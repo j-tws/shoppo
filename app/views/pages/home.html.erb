@@ -1,5 +1,7 @@
-<%= button_to "Log in with google", "/auth/google_oauth2", data: { turbo: "false" } %>
-
 <% if current_account %>
+  <%= button_to "Log out", "/logout", method: :delete %>
+
   <p>Logged in as <%= current_account.email %></p>
+<% else %>
+  <%= button_to "Log in with google", "/auth/google_oauth2", data: { turbo: "false" } %>
 <% end %>

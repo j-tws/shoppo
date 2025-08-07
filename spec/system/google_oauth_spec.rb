@@ -27,6 +27,10 @@ RSpec.describe("google oauth2 authentication", type: :system) do
       uid: "12345",
       provider: "google_oauth2"
     )
+    expect(page).to have_button("Log out")
+
+    click_on "Log out"
+    expect(page).to have_button("Log in with google")
 
     # clean up to reset omniauth to a consistent state
     OmniAuth.config.test_mode = false
