@@ -41,9 +41,11 @@ gem "thruster", require: false
 gem "omniauth-google-oauth2", "~> 1.2"
 gem "omniauth-rails_csrf_protection", "~> 1.0"
 
-
+# Tailwind for rails
 gem "tailwindcss-rails", "~> 4.3"
 
+# Super HTTP client library
+gem "faraday", "~> 2.13"
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 # gem "image_processing", "~> 1.2"
