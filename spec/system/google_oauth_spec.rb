@@ -18,9 +18,9 @@ RSpec.describe("google oauth2 authentication", type: :system) do
 
     visit root_path
 
-    click_on "Log in with google"
+    click_on "Login with Google"
 
-    expect(page).to have_text("Logged in as john.smith@gmail.com")
+    expect(page).to have_text("Hello 👋 John Smith")
     expect(Account.first).to have_attributes(
       name: "John Smith",
       email: "john.smith@gmail.com",
@@ -30,7 +30,7 @@ RSpec.describe("google oauth2 authentication", type: :system) do
     expect(page).to have_button("Log out")
 
     click_on "Log out"
-    expect(page).to have_button("Log in with google")
+    expect(page).to have_button("Login with Google")
 
     # clean up to reset omniauth to a consistent state
     OmniAuth.config.test_mode = false
