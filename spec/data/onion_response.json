@@ -1,0 +1,1374 @@
+{
+  "Products": [
+    {
+      "Products": [
+        {
+          "TileID": 1,
+          "Stockcode": 144336,
+          "Barcode": "9300633611972",
+          "GtinFormat": 13,
+          "CupPrice": 3.6,
+          "InstoreCupPrice": 3.6,
+          "CupMeasure": "1KG",
+          "CupString": "$3.60 / 1KG",
+          "InstoreCupString": "$3.60 / 1KG",
+          "HasCupPrice": true,
+          "InstoreHasCupPrice": true,
+          "Price": 3.6,
+          "IncrementalPrice": null,
+          "IncrementalWasPrice": null,
+          "IncrementalMinimumQuantity": null,
+          "IncrementalMinimumQuantityUnit": "g",
+          "PricePerKGLabel": null,
+          "MinWeightPrice": null,
+          "MaxWeightPrice": null,
+          "InstorePrice": 3.6,
+          "Name": "Woolworths Onion Brown Bag",
+          "DisplayName": "Woolworths Onion Brown Bag 1kg",
+          "UrlFriendlyName": "woolworths-onion-brown-bag",
+          "Description": " Woolworths Onion Brown Bag  1kg",
+          "SmallImageFile": "https://cdn0.woolworths.media/content/wowproductimages/small/144336.jpg",
+          "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/144336.jpg",
+          "LargeImageFile": "https://cdn0.woolworths.media/content/wowproductimages/large/144336.jpg",
+          "IsNew": false,
+          "IsHalfPrice": false,
+          "IsOnlineOnly": false,
+          "IsOnSpecial": false,
+          "InstoreIsOnSpecial": false,
+          "IsEdrSpecial": false,
+          "SavingsAmount": 0.0,
+          "InstoreSavingsAmount": 0.0,
+          "WasPrice": 3.6,
+          "InstoreWasPrice": 3.6,
+          "QuantityInTrolley": 0,
+          "Unit": "Each",
+          "MinimumQuantity": 1,
+          "HasBeenBoughtBefore": false,
+          "IsInTrolley": false,
+          "Source": "SearchServiceSearchProducts",
+          "SupplyLimit": 36,
+          "ProductLimit": 36,
+          "MaxSupplyLimitMessage": "36 item limit",
+          "IsRanged": true,
+          "IsInStock": true,
+          "PackageSize": "1kg",
+          "IsPmDelivery": false,
+          "IsForCollection": true,
+          "IsForDelivery": true,
+          "IsForExpress": true,
+          "ProductRestrictionMessage": null,
+          "ProductWarningMessage": null,
+          "CentreTag": {
+            "TagContent": "<a title=\"2 for $5.00\" href=\"/Shop/OfferGroup/21352540\"><span>2 for $5.00 - $2.50/1KG</span><i aria-hidden=\"true\" class=\"iconAct-Chevron_Right\"></i></a> ",
+            "TagLink": "",
+            "FallbackText": null,
+            "TagType": "Html",
+            "MultibuyData": {
+              "Quantity": 2,
+              "Price": 5,
+              "CupTag": "$2.50/1KG"
+            },
+            "MemberPriceData": null,
+            "FFPVMemberPriceData": null,
+            "TagContentText": "2 for $5.00 - $2.50/1KG ",
+            "DualImageTagContent": null,
+            "PromotionType": "NOT_SET",
+            "IsRegisteredRewardCardPromotion": false
+          },
+          "IsCentreTag": true,
+          "ImageTag": {
+            "TagContent": "/content/promotiontags/roundel-buy-more-save-more-200x200.png",
+            "TagLink": null,
+            "FallbackText": "Buy More Save More",
+            "TagType": "Image",
+            "MultibuyData": null,
+            "MemberPriceData": null,
+            "FFPVMemberPriceData": null,
+            "TagContentText": null,
+            "DualImageTagContent": null,
+            "PromotionType": "NOT_SET",
+            "IsRegisteredRewardCardPromotion": false
+          },
+          "HeaderTag": null,
+          "HasHeaderTag": false,
+          "UnitWeightInGrams": 0,
+          "SupplyLimitMessage": "'Woolworths Onion Brown Bag' has a supply limit of 36. The quantity in your cart has been reduced accordingly. To purchase a larger quantity, please contact us on 1800 000 610. Please note we do not supply trade orders.",
+          "SmallFormatDescription": "Woolworths Onion Brown Bag ",
+          "FullDescription": "Woolworths Onion Brown Bag ",
+          "IsAvailable": true,
+          "InstoreIsAvailable": true,
+          "IsPurchasable": true,
+          "InstoreIsPurchasable": true,
+          "AgeRestricted": false,
+          "DisplayQuantity": 1,
+          "RichDescription": null,
+          "HideWasSavedPrice": false,
+          "SapCategories": null,
+          "Brand": "Woolworths",
+          "IsRestrictedByDeliveryMethod": false,
+          "FooterTag": {
+            "TagContent": null,
+            "TagLink": null,
+            "FallbackText": null,
+            "TagType": "None",
+            "MultibuyData": null,
+            "MemberPriceData": null,
+            "FFPVMemberPriceData": null,
+            "TagContentText": null,
+            "DualImageTagContent": null,
+            "PromotionType": "NOT_SET",
+            "IsRegisteredRewardCardPromotion": false
+          },
+          "IsFooterEnabled": false,
+          "Diagnostics": "0",
+          "IsBundle": false,
+          "IsInFamily": false,
+          "ChildProducts": null,
+          "UrlOverride": null,
+          "AdditionalAttributes": {
+            "boxedcontents": null,
+            "addedvitaminsandminerals": "False",
+            "sapdepartmentname": "FRUIT AND VEG",
+            "spf": null,
+            "haircolour": null,
+            "lifestyleanddietarystatement": null,
+            "sapcategoryname": "VEG / FRESHCUTS / HARD PRODUCE",
+            "skintype": null,
+            "importantinformation": null,
+            "allergystatement": null,
+            "productdepthmm": null,
+            "skincondition": null,
+            "ophthalmologistapproved": null,
+            "healthstarrating": "5",
+            "hairtype": null,
+            "fragrance-free": null,
+            "sapsegmentname": "ONIONS BROWN P/P",
+            "suitablefor": null,
+            "PiesProductDepartmentsjson": "[{\"Id\":\"1-E5BEE36E\",\"Description\":\"Fruit & Veg\"}]",
+            "piessubcategorynamesjson": "[\"Carrots, Onions & Root Veg\"]",
+            "sapsegmentno": "3",
+            "productwidthmm": null,
+            "contains": null,
+            "sapsubcategoryname": "ONION",
+            "dermatologisttested": null,
+            "wool_productpackaging": null,
+            "dermatologicallyapproved": null,
+            "specialsgroupid": null,
+            "productimages": "144336.jpg,144336_2.jpg",
+            "productheightmm": null,
+            "r&r_hidereviews": null,
+            "microwavesafe": "False",
+            "paba-free": null,
+            "lifestyleclaim": null,
+            "alcoholfree": null,
+            "tgawarning": null,
+            "activeconstituents": null,
+            "microwaveable": "False",
+            "soap-free": null,
+            "countryoforigin": null,
+            "isexcludedfromsubstitution": "False",
+            "productimagecount": "2",
+            "r&r_loggedinreviews": null,
+            "anti-dandruff": null,
+            "servingsize-total-nip": null,
+            "tgahealthwarninglink": null,
+            "allergenmaybepresent": null,
+            "PiesProductDepartmentNodeId": "1-E5BEE36E",
+            "parabenfree": "False",
+            "vendorarticleid": null,
+            "containsgluten": "False",
+            "containsnuts": "False",
+            "ingredients": null,
+            "colour": null,
+            "manufacturer": null,
+            "sapcategoryno": "63",
+            "storageinstructions": "Stockroom Storage & Ambient Display",
+            "tgawarnings": null,
+            "piesdepartmentnamesjson": "[\"Fruit & Veg\"]",
+            "brand": "woolworths",
+            "oilfree": null,
+            "fragrance": null,
+            "antibacterial": "False",
+            "non-comedogenic": null,
+            "antiseptic": "False",
+            "bpafree": "False",
+            "vendorcostprice": null,
+            "description": null,
+            "sweatresistant": null,
+            "sapsubcategoryno": "758",
+            "antioxidant": "False",
+            "claims": null,
+            "phbalanced": null,
+            "wool_dietaryclaim": null,
+            "ophthalmologisttested": null,
+            "sulfatefree": "False",
+            "piescategorynamesjson": "[\"Vegetables\"]",
+            "servingsperpack-total-nip": null,
+            "nutritionalinformation": "{\"Name\":\"Nutritional Information\",\"Attributes\":[{\"Id\":908,\"Name\":\"Sugars Quantity Per 100g - SuffixUnits - NIP\",\"Value\":\"g\",\"Description\":\"Sugars Quantity Per 100g - SuffixUnits - NIP\",\"SortOrder\":646}]}",
+            "ovencook": "False",
+            "vegetarian": "False",
+            "hypo-allergenic": null,
+            "timer": null,
+            "dermatologistrecommended": null,
+            "sapdepartmentno": "30",
+            "allergencontains": null,
+            "waterresistant": null,
+            "friendlydisclaimer": null,
+            "recyclableinformation": null,
+            "usageinstructions": null,
+            "freezable": "False"
+          },
+          "DetailsImagePaths": [
+            "https://cdn0.woolworths.media/content/wowproductimages/large/144336.jpg"
+          ],
+          "Variety": null,
+          "Rating": {
+            "ReviewCount": 0,
+            "RatingCount": 0,
+            "RatingSum": 0,
+            "OneStarCount": 0,
+            "TwoStarCount": 0,
+            "ThreeStarCount": 0,
+            "FourStarCount": 0,
+            "FiveStarCount": 0,
+            "Average": 0,
+            "OneStarPercentage": 0,
+            "TwoStarPercentage": 0,
+            "ThreeStarPercentage": 0,
+            "FourStarPercentage": 0,
+            "FiveStarPercentage": 0
+          },
+          "HasProductSubs": false,
+          "IsSponsoredAd": false,
+          "AdID": null,
+          "AdIndex": null,
+          "AdStatus": null,
+          "IsMarketProduct": false,
+          "IsGiftable": false,
+          "Vendor": null,
+          "Untraceable": false,
+          "ThirdPartyProductInfo": null,
+          "MarketFeatures": null,
+          "MarketSpecifications": null,
+          "SupplyLimitSource": "ProductLimit",
+          "Tags": [
+            {
+              "Content": {
+                "Type": "Roundel",
+                "Position": "Top",
+                "Attributes": {
+                  "ImagePath": "/content/promotiontags/roundel-buy-more-save-more-200x200.png",
+                  "FallbackText": "Buy More Save More"
+                },
+                "FFPVAttributes": null
+              },
+              "TemplateId": null,
+              "Metadata": null
+            },
+            {
+              "Content": {
+                "Type": "PromotionInformation",
+                "Position": "Top",
+                "Attributes": {
+                  "TagLink": "",
+                  "Text": "2 for $5.00 - $2.50/1KG ",
+                  "Html": "<a title=\"2 for $5.00\" href=\"/Shop/OfferGroup/21352540\"><span>2 for $5.00 - $2.50/1KG</span><i aria-hidden=\"true\" class=\"iconAct-Chevron_Right\"></i></a> ",
+                  "IsRegisteredRewardCardPromotion": "False"
+                },
+                "FFPVAttributes": null
+              },
+              "TemplateId": null,
+              "Metadata": null
+            }
+          ],
+          "IsPersonalisedByPurchaseHistory": false,
+          "IsFromFacetedSearch": false,
+          "NextAvailabilityDate": "2025-08-26T00:00:00.0000000Z",
+          "NumberOfSubstitutes": 0,
+          "IsPrimaryVariant": false,
+          "VariantGroupId": 0,
+          "HasVariants": false,
+          "VariantTitle": null,
+          "IsTobacco": false,
+          "IsB2BExtendedRangeSapCategory": false,
+          "IsFreeShipping": null,
+          "FulfilmentStoreId": 1101,
+          "B2BExtendedRange": null,
+          "OfferId": null,
+          "BundleProductGroups": null
+        }
+      ],
+      "Name": "Woolworths Onion Brown Bag",
+      "DisplayName": "Woolworths Onion Brown Bag 1kg"
+    },
+    {
+      "Products": [
+        {
+          "TileID": 2,
+          "Stockcode": 222992,
+          "Barcode": "9300681169340",
+          "GtinFormat": 13,
+          "CupPrice": 2.12,
+          "InstoreCupPrice": 2.12,
+          "CupMeasure": "100G",
+          "CupString": "$2.12 / 100G",
+          "InstoreCupString": "$2.12 / 100G",
+          "HasCupPrice": true,
+          "InstoreHasCupPrice": true,
+          "Price": 3.5,
+          "IncrementalPrice": null,
+          "IncrementalWasPrice": null,
+          "IncrementalMinimumQuantity": null,
+          "IncrementalMinimumQuantityUnit": "g",
+          "PricePerKGLabel": null,
+          "MinWeightPrice": null,
+          "MaxWeightPrice": null,
+          "InstorePrice": 3.5,
+          "Name": "Gravox Brown Onion Liquid Gravy Pouch BROWN ONION",
+          "DisplayName": "Gravox Brown Onion Liquid Gravy Pouch 165g",
+          "UrlFriendlyName": "gravox-brown-onion-liquid-gravy-pouch-brown-onion",
+          "Description": " Gravox Brown Onion Liquid<br>Gravy Pouch BROWN... 165g",
+          "SmallImageFile": "https://cdn0.woolworths.media/content/wowproductimages/small/222992.jpg",
+          "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/222992.jpg",
+          "LargeImageFile": "https://cdn0.woolworths.media/content/wowproductimages/large/222992.jpg",
+          "IsNew": false,
+          "IsHalfPrice": false,
+          "IsOnlineOnly": false,
+          "IsOnSpecial": false,
+          "InstoreIsOnSpecial": false,
+          "IsEdrSpecial": false,
+          "SavingsAmount": 0.0,
+          "InstoreSavingsAmount": 0.0,
+          "WasPrice": 3.5,
+          "InstoreWasPrice": 3.5,
+          "QuantityInTrolley": 0,
+          "Unit": "Each",
+          "MinimumQuantity": 1,
+          "HasBeenBoughtBefore": false,
+          "IsInTrolley": false,
+          "Source": "SearchServiceSearchProducts",
+          "SupplyLimit": 23,
+          "ProductLimit": 36,
+          "MaxSupplyLimitMessage": "23 item(s) left",
+          "IsRanged": true,
+          "IsInStock": true,
+          "PackageSize": "165g",
+          "IsPmDelivery": false,
+          "IsForCollection": true,
+          "IsForDelivery": true,
+          "IsForExpress": true,
+          "ProductRestrictionMessage": null,
+          "ProductWarningMessage": null,
+          "CentreTag": {
+            "TagContent": "<a title=\"2 for $5.00\" href=\"/Shop/OfferGroup/21294385\"><span>2 for $5.00 - $1.52/100G</span><i aria-hidden=\"true\" class=\"iconAct-Chevron_Right\"></i></a> ",
+            "TagLink": "",
+            "FallbackText": null,
+            "TagType": "Html",
+            "MultibuyData": {
+              "Quantity": 2,
+              "Price": 5,
+              "CupTag": "$1.52/100G"
+            },
+            "MemberPriceData": null,
+            "FFPVMemberPriceData": null,
+            "TagContentText": "2 for $5.00 - $1.52/100G ",
+            "DualImageTagContent": null,
+            "PromotionType": "NOT_SET",
+            "IsRegisteredRewardCardPromotion": false
+          },
+          "IsCentreTag": true,
+          "ImageTag": {
+            "TagContent": "/content/promotiontags/roundel-buy-more-save-more-200x200.png",
+            "TagLink": null,
+            "FallbackText": "Buy More Save More",
+            "TagType": "Image",
+            "MultibuyData": null,
+            "MemberPriceData": null,
+            "FFPVMemberPriceData": null,
+            "TagContentText": null,
+            "DualImageTagContent": null,
+            "PromotionType": "NOT_SET",
+            "IsRegisteredRewardCardPromotion": false
+          },
+          "HeaderTag": null,
+          "HasHeaderTag": false,
+          "UnitWeightInGrams": 0,
+          "SupplyLimitMessage": "'Gravox Brown Onion Liquid Gravy Pouch BROWN ONION' has a supply limit of 23. The quantity in your cart has been reduced accordingly. To purchase a larger quantity, please contact us on 1800 000 610. Please note we do not supply trade orders.",
+          "SmallFormatDescription": "Gravox Brown Onion Liquid Gravy Pouch BROWN ONION",
+          "FullDescription": "Gravox Brown Onion Liquid Gravy Pouch BROWN ONION",
+          "IsAvailable": true,
+          "InstoreIsAvailable": true,
+          "IsPurchasable": true,
+          "InstoreIsPurchasable": true,
+          "AgeRestricted": false,
+          "DisplayQuantity": 1,
+          "RichDescription": null,
+          "HideWasSavedPrice": false,
+          "SapCategories": null,
+          "Brand": "Gravox",
+          "IsRestrictedByDeliveryMethod": false,
+          "FooterTag": {
+            "TagContent": null,
+            "TagLink": null,
+            "FallbackText": null,
+            "TagType": "None",
+            "MultibuyData": null,
+            "MemberPriceData": null,
+            "FFPVMemberPriceData": null,
+            "TagContentText": null,
+            "DualImageTagContent": null,
+            "PromotionType": "NOT_SET",
+            "IsRegisteredRewardCardPromotion": false
+          },
+          "IsFooterEnabled": false,
+          "Diagnostics": "1",
+          "IsBundle": false,
+          "IsInFamily": false,
+          "ChildProducts": null,
+          "UrlOverride": null,
+          "AdditionalAttributes": {
+            "boxedcontents": null,
+            "addedvitaminsandminerals": "False",
+            "sapdepartmentname": "GROCERIES",
+            "spf": null,
+            "haircolour": null,
+            "lifestyleanddietarystatement": "Gluten Free,Low Fat,Low Saturated Fat,Low Sugar",
+            "sapcategoryname": "COOKING NEEDS",
+            "skintype": null,
+            "importantinformation": null,
+            "allergystatement": "Egg Free,Fish Free,Gluten Free,No Artificial Colours or Flavours,No Artificial Preservatives,Soy Free,Wheat Free",
+            "productdepthmm": null,
+            "skincondition": null,
+            "ophthalmologistapproved": null,
+            "healthstarrating": "3",
+            "hairtype": null,
+            "fragrance-free": null,
+            "sapsegmentname": "LIQUID",
+            "suitablefor": null,
+            "PiesProductDepartmentsjson": "[{\"Id\":\"1_39FD49C\",\"Description\":\"Pantry\"}]",
+            "piessubcategorynamesjson": "[\"Stock & Gravy\"]",
+            "sapsegmentno": "4",
+            "productwidthmm": null,
+            "contains": null,
+            "sapsubcategoryname": "GRAVY",
+            "dermatologisttested": null,
+            "wool_productpackaging": null,
+            "dermatologicallyapproved": null,
+            "specialsgroupid": null,
+            "productimages": "222992.jpg,222992_1.jpg,222992_2.jpg,222992_6.jpg,222992_10.jpg",
+            "productheightmm": null,
+            "r&r_hidereviews": null,
+            "microwavesafe": "False",
+            "paba-free": null,
+            "lifestyleclaim": null,
+            "alcoholfree": null,
+            "tgawarning": null,
+            "activeconstituents": null,
+            "microwaveable": "False",
+            "soap-free": null,
+            "countryoforigin": null,
+            "isexcludedfromsubstitution": "False",
+            "productimagecount": "5",
+            "r&r_loggedinreviews": null,
+            "anti-dandruff": null,
+            "servingsize-total-nip": null,
+            "tgahealthwarninglink": null,
+            "allergenmaybepresent": null,
+            "PiesProductDepartmentNodeId": "1_39FD49C",
+            "parabenfree": "False",
+            "vendorarticleid": null,
+            "containsgluten": "False",
+            "containsnuts": "False",
+            "ingredients": "Water, Onion 10% (Rehydrated), Skim Milk (Reconstituted), Thickeners (1442 From Maize, Xanthan Gum), Tomato Puree, Natural Flavours, Yeast Extract, Sugar, Emulsifiers (471, 433), Colour (Caramel III), Salt, Spice.  <br>  <b><br></b> <b>INGREDIENT/S CONTAIN MILK PRODUCTS.</b>",
+            "colour": null,
+            "manufacturer": null,
+            "sapcategoryno": "74",
+            "storageinstructions": null,
+            "tgawarnings": null,
+            "piesdepartmentnamesjson": "[\"Pantry\"]",
+            "brand": "gravox",
+            "oilfree": null,
+            "fragrance": null,
+            "antibacterial": "False",
+            "non-comedogenic": null,
+            "antiseptic": "False",
+            "bpafree": "False",
+            "vendorcostprice": null,
+            "description": "Bring some smiles to the dinner table with Gravox Brown Onion Gravy. This classic gravy is perfect with sausages, mash and peas and is also tasty cooked into a steak pie. Enhance the taste of your family dinner with Gravox Brown Onion Gravy. This classic gravy is a perfect match for sausages, mash and peas, and it can also be used to elevate the flavor of a steak pie. Gravox Brown Onion Gravy is easy to prepare, and it contains no artificial colors or flavors and no added MSG, making it a great choice for your family. This delicious gravy is also gluten-free, making it perfect for those with dietary restrictions. Whether you enjoy this gravy with sausages and mashed potato, use it as a stir-fry sauce with mushrooms, or pair it with barbecued chicken, Gravox Brown Onion Gravy is sure to delight your taste buds. So why wait? Bring some smiles to the dinner table and try Gravox Brown Onion Gravy today!<br><br>Contains no artificial colours, flavours or preservatives<br><br>Made with no added MSG<br><br>Gluten free<br><br>Perfect for bangers and mash<br><br>Also delicious with steak, pork chops and meatballs",
+            "sweatresistant": null,
+            "sapsubcategoryno": "33",
+            "antioxidant": "False",
+            "claims": null,
+            "phbalanced": null,
+            "wool_dietaryclaim": null,
+            "ophthalmologisttested": null,
+            "sulfatefree": "False",
+            "piescategorynamesjson": "[\"Cooking Sauces & Recipe Bases\"]",
+            "servingsperpack-total-nip": null,
+            "nutritionalinformation": "{\"Name\":\"Nutritional Information\",\"Attributes\":[{\"Id\":705,\"Name\":\"Carbohydrate Quantity Per 100g - Total - NIP\",\"Value\":\"6.8g\",\"Description\":\"Carbohydrate Quantity Per 100g - Total - NIP\",\"SortOrder\":83},{\"Id\":706,\"Name\":\"Carbohydrate Quantity Per Serve - Total - NIP\",\"Value\":\"3.7g\",\"Description\":\"Carbohydrate Quantity Per Serve - Total - NIP\",\"SortOrder\":87},{\"Id\":125,\"Name\":\"Cholesterol Quantity Per Serve - Total - NIP\",\"Value\":\"12.65mg\",\"Description\":\"Cholesterol Quantity Per Serve - Total - NIP\",\"SortOrder\":115},{\"Id\":759,\"Name\":\"Energy kJ Quantity Per 100g - Total - NIP\",\"Value\":\"145.0kJ\",\"Description\":\"Energy kJ Quantity Per 100g - Total - NIP\",\"SortOrder\":239},{\"Id\":760,\"Name\":\"Energy kJ Quantity Per Serve - Total - NIP\",\"Value\":\"80.0kJ\",\"Description\":\"Energy kJ Quantity Per Serve - Total - NIP\",\"SortOrder\":243},{\"Id\":253,\"Name\":\"Fat Saturated Quantity Per 100g - Total - NIP\",\"Value\":\"0.3g\",\"Description\":\"Fat Saturated Quantity Per 100g - Total - NIP\",\"SortOrder\":251},{\"Id\":258,\"Name\":\"Fat Saturated Quantity Per Serve - Total - NIP\",\"Value\":\"0.2g\",\"Description\":\"Fat Saturated Quantity Per Serve - Total - NIP\",\"SortOrder\":255},{\"Id\":764,\"Name\":\"Fat Total Quantity Per 100g - Total - NIP\",\"Value\":\"0.4g\",\"Description\":\"Fat Total Quantity Per 100g - Total - NIP\",\"SortOrder\":263},{\"Id\":166,\"Name\":\"Fat Total Quantity Per 100g - ValueWord - NIP\",\"Value\":\"0.4\",\"Description\":\"Fat Total Quantity Per 100g - ValueWord - NIP\",\"SortOrder\":264},{\"Id\":264,\"Name\":\"Fat Total Quantity Per Serve - Total - NIP\",\"Value\":\"0.2g\",\"Description\":\"Fat Total Quantity Per Serve - Total - NIP\",\"SortOrder\":267},{\"Id\":834,\"Name\":\"Monounsaturated Quantity Per Serve - Total - NIP\",\"Value\":\"0.41g\",\"Description\":\"Monounsaturated Quantity Per Serve - Total - NIP\",\"SortOrder\":483},{\"Id\":435,\"Name\":\"Polyunsaturated Quantity Per Serve - Total - NIP\",\"Value\":\"0.09g\",\"Description\":\"Polyunsaturated Quantity Per Serve - Total - NIP\",\"SortOrder\":567},{\"Id\":493,\"Name\":\"Potassium Quantity Per Serve - Total - NIP\",\"Value\":\"66mg\",\"Description\":\"Potassium Quantity Per Serve - Total - NIP\",\"SortOrder\":579},{\"Id\":878,\"Name\":\"Protein Quantity Per 100g - Total - NIP\",\"Value\":\"0.8g\",\"Description\":\"Protein Quantity Per 100g - Total - NIP\",\"SortOrder\":587},{\"Id\":882,\"Name\":\"Protein Quantity Per Serve - Total - NIP\",\"Value\":\"0.4g\",\"Description\":\"Protein Quantity Per Serve - Total - NIP\",\"SortOrder\":591},{\"Id\":477,\"Name\":\"Serving Size - Total - NIP\",\"Value\":\"55.0 G\",\"Description\":\"Serving Size - Total - NIP\",\"SortOrder\":607},{\"Id\":544,\"Name\":\"Servings Per Pack - Total - NIP\",\"Value\":\"3.0\",\"Description\":\"Servings Per Pack - Total - NIP\",\"SortOrder\":611},{\"Id\":491,\"Name\":\"Sodium Quantity Per 100g - Total - NIP\",\"Value\":\"452.0mg\",\"Description\":\"Sodium Quantity Per 100g - Total - NIP\",\"SortOrder\":623},{\"Id\":495,\"Name\":\"Sodium Quantity Per Serve - Total - NIP\",\"Value\":\"249.0mg\",\"Description\":\"Sodium Quantity Per Serve - Total - NIP\",\"SortOrder\":627},{\"Id\":908,\"Name\":\"Sugars Quantity Per 100g - SuffixUnits - NIP\",\"Value\":\"g\",\"Description\":\"Sugars Quantity Per 100g - SuffixUnits - NIP\",\"SortOrder\":646},{\"Id\":909,\"Name\":\"Sugars Quantity Per 100g - Total - NIP\",\"Value\":\"2.6g\",\"Description\":\"Sugars Quantity Per 100g - Total - NIP\",\"SortOrder\":647},{\"Id\":910,\"Name\":\"Sugars Quantity Per 100g - ValueWord - NIP\",\"Value\":\"2.6\",\"Description\":\"Sugars Quantity Per 100g - ValueWord - NIP\",\"SortOrder\":648},{\"Id\":911,\"Name\":\"Sugars Quantity Per Serve - SuffixUnits - NIP\",\"Value\":\"g\",\"Description\":\"Sugars Quantity Per Serve - SuffixUnits - NIP\",\"SortOrder\":650},{\"Id\":912,\"Name\":\"Sugars Quantity Per Serve - Total - NIP\",\"Value\":\"1.4g\",\"Description\":\"Sugars Quantity Per Serve - Total - NIP\",\"SortOrder\":651},{\"Id\":572,\"Name\":\"Sugars Quantity Per Serve - ValueWord - NIP\",\"Value\":\"1.4\",\"Description\":\"Sugars Quantity Per Serve - ValueWord - NIP\",\"SortOrder\":652},{\"Id\":593,\"Name\":\"Trans Quantity Per 100g - Total - NIP\",\"Value\":\"0.1g\",\"Description\":\"Trans Quantity Per 100g - Total - NIP\",\"SortOrder\":667},{\"Id\":510,\"Name\":\"Trans Quantity Per Serve - Total - NIP\",\"Value\":\"0.05g\",\"Description\":\"Trans Quantity Per Serve - Total - NIP\",\"SortOrder\":671}]}",
+            "ovencook": "False",
+            "vegetarian": "False",
+            "hypo-allergenic": null,
+            "timer": null,
+            "dermatologistrecommended": null,
+            "sapdepartmentno": "5",
+            "allergencontains": "Milk",
+            "waterresistant": null,
+            "friendlydisclaimer": null,
+            "recyclableinformation": null,
+            "usageinstructions": null,
+            "freezable": "False"
+          },
+          "DetailsImagePaths": [
+            "https://cdn0.woolworths.media/content/wowproductimages/large/222992.jpg"
+          ],
+          "Variety": "BROWN ONION",
+          "Rating": {
+            "ReviewCount": 0,
+            "RatingCount": 0,
+            "RatingSum": 0,
+            "OneStarCount": 0,
+            "TwoStarCount": 0,
+            "ThreeStarCount": 0,
+            "FourStarCount": 0,
+            "FiveStarCount": 0,
+            "Average": 0,
+            "OneStarPercentage": 0,
+            "TwoStarPercentage": 0,
+            "ThreeStarPercentage": 0,
+            "FourStarPercentage": 0,
+            "FiveStarPercentage": 0
+          },
+          "HasProductSubs": false,
+          "IsSponsoredAd": false,
+          "AdID": null,
+          "AdIndex": null,
+          "AdStatus": null,
+          "IsMarketProduct": false,
+          "IsGiftable": false,
+          "Vendor": null,
+          "Untraceable": false,
+          "ThirdPartyProductInfo": null,
+          "MarketFeatures": null,
+          "MarketSpecifications": null,
+          "SupplyLimitSource": "StockQuantity",
+          "Tags": [
+            {
+              "Content": {
+                "Type": "Roundel",
+                "Position": "Top",
+                "Attributes": {
+                  "ImagePath": "/content/promotiontags/roundel-buy-more-save-more-200x200.png",
+                  "FallbackText": "Buy More Save More"
+                },
+                "FFPVAttributes": null
+              },
+              "TemplateId": null,
+              "Metadata": null
+            },
+            {
+              "Content": {
+                "Type": "PromotionInformation",
+                "Position": "Top",
+                "Attributes": {
+                  "TagLink": "",
+                  "Text": "2 for $5.00 - $1.52/100G ",
+                  "Html": "<a title=\"2 for $5.00\" href=\"/Shop/OfferGroup/21294385\"><span>2 for $5.00 - $1.52/100G</span><i aria-hidden=\"true\" class=\"iconAct-Chevron_Right\"></i></a> ",
+                  "IsRegisteredRewardCardPromotion": "False"
+                },
+                "FFPVAttributes": null
+              },
+              "TemplateId": null,
+              "Metadata": null
+            }
+          ],
+          "IsPersonalisedByPurchaseHistory": false,
+          "IsFromFacetedSearch": false,
+          "NextAvailabilityDate": "2025-08-26T00:00:00.0000000Z",
+          "NumberOfSubstitutes": 0,
+          "IsPrimaryVariant": false,
+          "VariantGroupId": 0,
+          "HasVariants": false,
+          "VariantTitle": null,
+          "IsTobacco": false,
+          "IsB2BExtendedRangeSapCategory": false,
+          "IsFreeShipping": null,
+          "FulfilmentStoreId": 1101,
+          "B2BExtendedRange": null,
+          "OfferId": null,
+          "BundleProductGroups": null
+        }
+      ],
+      "Name": "Gravox Brown Onion Liquid Gravy Pouch BROWN ONION",
+      "DisplayName": "Gravox Brown Onion Liquid Gravy Pouch 165g"
+    }
+  ],
+  "Corrections": null,
+  "SearchResultsCount": 2,
+  "VisualShoppingAisleResponse": [],
+  "Aggregations": [
+    {
+      "Name": "Level1Categories",
+      "DisplayName": "Categories",
+      "Type": "Multi",
+      "FilterType": "Term",
+      "FilterDataType": "String",
+      "Results": [
+        {
+          "Name": "1-E5BEE36E",
+          "Term": "1-E5BEE36E",
+          "ExtraOutputFields": {
+            "description": "Fruit & Veg",
+            "nodelevel": 1,
+            "displayorder": 2,
+            "parentnodeid": "1-4A3B264C"
+          },
+          "Min": null,
+          "Max": null,
+          "Applied": false,
+          "Count": 1,
+          "Statement": null,
+          "DisplayCoachMarks": false
+        },
+        {
+          "Name": "1_39FD49C",
+          "Term": "1_39FD49C",
+          "ExtraOutputFields": {
+            "description": "Pantry",
+            "nodelevel": 1,
+            "displayorder": 18,
+            "parentnodeid": "1-4A3B264C"
+          },
+          "Min": null,
+          "Max": null,
+          "Applied": false,
+          "Count": 1,
+          "Statement": null,
+          "DisplayCoachMarks": false
+        }
+      ],
+      "ResultsGrouped": null,
+      "State": "Closed",
+      "Rank": 0,
+      "AdditionalResults": false,
+      "DesignType": "Default",
+      "ShowFilter": false,
+      "Statement": null,
+      "DisplayCoachMarks": false,
+      "DisplayIcons": false
+    },
+    {
+      "Name": "SoldBy",
+      "DisplayName": "Sold By",
+      "Type": "Multi",
+      "FilterType": "Term",
+      "FilterDataType": "String",
+      "Results": [
+        {
+          "Name": "Woolworths",
+          "Term": "Woolworths",
+          "ExtraOutputFields": {},
+          "Min": null,
+          "Max": null,
+          "Applied": false,
+          "Count": 2,
+          "Statement": "Items sold and shipped by Woolworths",
+          "DisplayCoachMarks": false
+        }
+      ],
+      "ResultsGrouped": null,
+      "State": "Closed",
+      "Rank": 1,
+      "AdditionalResults": false,
+      "DesignType": "Default",
+      "ShowFilter": true,
+      "Statement": "<div style=\"font-size:14px; line-height:20px; color:#3A474E; margin-bottom:8px;\">Everyday Market items are sold by our Everyday Market partners, and are not sold by Woolworths, and are shipped separately from your Woolworths items.</div><div style=\"font-size:14px; line-height:20px; color:#3A474E; margin-bottom:28px;\"><a style=\"padding-top:8px;\" href=\"https://www.woolworths.com.au/shop/discover/everyday-market\" target =\"_blank\">Learn more <i aria-hidden=\"true\" class=\"iconAct-External_Link\"></i></a></div>",
+      "DisplayCoachMarks": false,
+      "DisplayIcons": true
+    },
+    {
+      "Name": "Brand",
+      "DisplayName": "Brand",
+      "Type": "Multi",
+      "FilterType": "Term",
+      "FilterDataType": "String",
+      "Results": null,
+      "ResultsGrouped": [
+        {
+          "Alphabet": "0-9",
+          "Filters": []
+        },
+        {
+          "Alphabet": "A",
+          "Filters": []
+        },
+        {
+          "Alphabet": "B",
+          "Filters": []
+        },
+        {
+          "Alphabet": "C",
+          "Filters": []
+        },
+        {
+          "Alphabet": "D",
+          "Filters": []
+        },
+        {
+          "Alphabet": "E",
+          "Filters": []
+        },
+        {
+          "Alphabet": "F",
+          "Filters": []
+        },
+        {
+          "Alphabet": "G",
+          "Filters": [
+            {
+              "Name": "Gravox",
+              "Term": "Gravox",
+              "ExtraOutputFields": {},
+              "Min": null,
+              "Max": null,
+              "Applied": false,
+              "Count": 1,
+              "Statement": null,
+              "DisplayCoachMarks": false
+            }
+          ]
+        },
+        {
+          "Alphabet": "H",
+          "Filters": []
+        },
+        {
+          "Alphabet": "I",
+          "Filters": []
+        },
+        {
+          "Alphabet": "J",
+          "Filters": []
+        },
+        {
+          "Alphabet": "K",
+          "Filters": []
+        },
+        {
+          "Alphabet": "L",
+          "Filters": []
+        },
+        {
+          "Alphabet": "M",
+          "Filters": []
+        },
+        {
+          "Alphabet": "N",
+          "Filters": []
+        },
+        {
+          "Alphabet": "O",
+          "Filters": []
+        },
+        {
+          "Alphabet": "P",
+          "Filters": []
+        },
+        {
+          "Alphabet": "Q",
+          "Filters": []
+        },
+        {
+          "Alphabet": "R",
+          "Filters": []
+        },
+        {
+          "Alphabet": "S",
+          "Filters": []
+        },
+        {
+          "Alphabet": "T",
+          "Filters": []
+        },
+        {
+          "Alphabet": "U",
+          "Filters": []
+        },
+        {
+          "Alphabet": "V",
+          "Filters": []
+        },
+        {
+          "Alphabet": "W",
+          "Filters": [
+            {
+              "Name": "Woolworths",
+              "Term": "Woolworths",
+              "ExtraOutputFields": {},
+              "Min": null,
+              "Max": null,
+              "Applied": false,
+              "Count": 1,
+              "Statement": null,
+              "DisplayCoachMarks": false
+            }
+          ]
+        },
+        {
+          "Alphabet": "X",
+          "Filters": []
+        },
+        {
+          "Alphabet": "Y",
+          "Filters": []
+        },
+        {
+          "Alphabet": "Z",
+          "Filters": []
+        }
+      ],
+      "State": "Closed",
+      "Rank": 2,
+      "AdditionalResults": false,
+      "DesignType": "Default",
+      "ShowFilter": true,
+      "Statement": null,
+      "DisplayCoachMarks": false,
+      "DisplayIcons": false
+    },
+    {
+      "Name": "Allergens",
+      "DisplayName": "Allergens",
+      "Type": "Multi",
+      "FilterType": "Term",
+      "FilterDataType": "String",
+      "Results": null,
+      "ResultsGrouped": [
+        {
+          "Alphabet": "0-9",
+          "Filters": []
+        },
+        {
+          "Alphabet": "A",
+          "Filters": []
+        },
+        {
+          "Alphabet": "B",
+          "Filters": []
+        },
+        {
+          "Alphabet": "C",
+          "Filters": []
+        },
+        {
+          "Alphabet": "D",
+          "Filters": []
+        },
+        {
+          "Alphabet": "E",
+          "Filters": [
+            {
+              "Name": "Egg Free",
+              "Term": "Egg Free",
+              "ExtraOutputFields": {},
+              "Min": null,
+              "Max": null,
+              "Applied": false,
+              "Count": 1,
+              "Statement": null,
+              "DisplayCoachMarks": false
+            }
+          ]
+        },
+        {
+          "Alphabet": "F",
+          "Filters": [
+            {
+              "Name": "Fish Free",
+              "Term": "Fish Free",
+              "ExtraOutputFields": {},
+              "Min": null,
+              "Max": null,
+              "Applied": false,
+              "Count": 1,
+              "Statement": null,
+              "DisplayCoachMarks": false
+            }
+          ]
+        },
+        {
+          "Alphabet": "G",
+          "Filters": [
+            {
+              "Name": "Gluten Free",
+              "Term": "Gluten Free",
+              "ExtraOutputFields": {},
+              "Min": null,
+              "Max": null,
+              "Applied": false,
+              "Count": 1,
+              "Statement": null,
+              "DisplayCoachMarks": false
+            }
+          ]
+        },
+        {
+          "Alphabet": "H",
+          "Filters": []
+        },
+        {
+          "Alphabet": "I",
+          "Filters": []
+        },
+        {
+          "Alphabet": "J",
+          "Filters": []
+        },
+        {
+          "Alphabet": "K",
+          "Filters": []
+        },
+        {
+          "Alphabet": "L",
+          "Filters": []
+        },
+        {
+          "Alphabet": "M",
+          "Filters": []
+        },
+        {
+          "Alphabet": "N",
+          "Filters": [
+            {
+              "Name": "No Artificial Colours or Flavours",
+              "Term": "No Artificial Colours or Flavours",
+              "ExtraOutputFields": {},
+              "Min": null,
+              "Max": null,
+              "Applied": false,
+              "Count": 1,
+              "Statement": null,
+              "DisplayCoachMarks": false
+            },
+            {
+              "Name": "No Artificial Preservatives",
+              "Term": "No Artificial Preservatives",
+              "ExtraOutputFields": {},
+              "Min": null,
+              "Max": null,
+              "Applied": false,
+              "Count": 1,
+              "Statement": null,
+              "DisplayCoachMarks": false
+            }
+          ]
+        },
+        {
+          "Alphabet": "O",
+          "Filters": []
+        },
+        {
+          "Alphabet": "P",
+          "Filters": []
+        },
+        {
+          "Alphabet": "Q",
+          "Filters": []
+        },
+        {
+          "Alphabet": "R",
+          "Filters": []
+        },
+        {
+          "Alphabet": "S",
+          "Filters": [
+            {
+              "Name": "Soy Free",
+              "Term": "Soy Free",
+              "ExtraOutputFields": {},
+              "Min": null,
+              "Max": null,
+              "Applied": false,
+              "Count": 1,
+              "Statement": null,
+              "DisplayCoachMarks": false
+            }
+          ]
+        },
+        {
+          "Alphabet": "T",
+          "Filters": []
+        },
+        {
+          "Alphabet": "U",
+          "Filters": []
+        },
+        {
+          "Alphabet": "V",
+          "Filters": []
+        },
+        {
+          "Alphabet": "W",
+          "Filters": [
+            {
+              "Name": "Wheat Free",
+              "Term": "Wheat Free",
+              "ExtraOutputFields": {},
+              "Min": null,
+              "Max": null,
+              "Applied": false,
+              "Count": 1,
+              "Statement": null,
+              "DisplayCoachMarks": false
+            }
+          ]
+        },
+        {
+          "Alphabet": "X",
+          "Filters": []
+        },
+        {
+          "Alphabet": "Y",
+          "Filters": []
+        },
+        {
+          "Alphabet": "Z",
+          "Filters": []
+        }
+      ],
+      "State": "Closed",
+      "Rank": 3,
+      "AdditionalResults": false,
+      "DesignType": "Default",
+      "ShowFilter": true,
+      "Statement": "<div style=\"display:flex; flex-direction:row; align-items:flex-start; padding:16px; gap:16px; border-radius:8px; background-color:rgb(237, 245, 250); margin-bottom: 20px;\"><i style=\"display: flex;\" class=\"iconNoti-Info_Circle_Filled hide-in-mobile\" aria-label=\"information\"><i class=\"path1 icon\"></i> <i class=\"path2 icon\"></i><i class=\"path3 icon\"></i></i><div><p class=\"hide-in-mobile\" style=\"font-weight: 500; font-size: 14px; line-height: 20px; color: rgba(58, 71, 78); align-self: stretch; margin-bottom: 8px;\">Filters are a guide only</p><span style=\"font-weight: 400; font-size: 14px; line-height: 20px;\">Please always check the product label or enquire with the manufacturer before consuming.<br><a aria-label=\"Learn about our filters curated by SpoonGuru, This opens a new tab\" href=\"https://www.woolworths.com.au/shop/discover/healthy-eating/allergies-and-intolerances/filters\" target=\"_blank\">Learn about our filters  <i aria-hidden=\"true\" class=\"iconAct-External_Link\"></i></a></span></div><div style=\"align-items: top;\" aria-label=\"Powered by Spoon Guru\"><img aria-hidden=\"true\" class=\"hide-in-mobile\" src=\"https://uatcdn0.woolworths.media/wowssr/a10/browser/assets/images/search/spoon-guru.png\" alt=\"Powered by Spoon Guru\" style=\"height: 24px; width: 66px; display: block;\"/></div></div>",
+      "DisplayCoachMarks": false,
+      "DisplayIcons": false
+    },
+    {
+      "Name": "Lifestyle",
+      "DisplayName": "Dietary and Lifestyle",
+      "Type": "Multi",
+      "FilterType": "Term",
+      "FilterDataType": "String",
+      "Results": null,
+      "ResultsGrouped": [
+        {
+          "Alphabet": "0-9",
+          "Filters": []
+        },
+        {
+          "Alphabet": "A",
+          "Filters": []
+        },
+        {
+          "Alphabet": "B",
+          "Filters": []
+        },
+        {
+          "Alphabet": "C",
+          "Filters": []
+        },
+        {
+          "Alphabet": "D",
+          "Filters": []
+        },
+        {
+          "Alphabet": "E",
+          "Filters": []
+        },
+        {
+          "Alphabet": "F",
+          "Filters": []
+        },
+        {
+          "Alphabet": "G",
+          "Filters": [
+            {
+              "Name": "Gluten Free",
+              "Term": "Gluten Free",
+              "ExtraOutputFields": {},
+              "Min": null,
+              "Max": null,
+              "Applied": false,
+              "Count": 1,
+              "Statement": null,
+              "DisplayCoachMarks": false
+            }
+          ]
+        },
+        {
+          "Alphabet": "H",
+          "Filters": []
+        },
+        {
+          "Alphabet": "I",
+          "Filters": []
+        },
+        {
+          "Alphabet": "J",
+          "Filters": []
+        },
+        {
+          "Alphabet": "K",
+          "Filters": []
+        },
+        {
+          "Alphabet": "L",
+          "Filters": [
+            {
+              "Name": "Low Fat",
+              "Term": "Low Fat",
+              "ExtraOutputFields": {},
+              "Min": null,
+              "Max": null,
+              "Applied": false,
+              "Count": 1,
+              "Statement": null,
+              "DisplayCoachMarks": false
+            },
+            {
+              "Name": "Low Saturated Fat",
+              "Term": "Low Saturated Fat",
+              "ExtraOutputFields": {},
+              "Min": null,
+              "Max": null,
+              "Applied": false,
+              "Count": 1,
+              "Statement": null,
+              "DisplayCoachMarks": false
+            },
+            {
+              "Name": "Low Sugar",
+              "Term": "Low Sugar",
+              "ExtraOutputFields": {},
+              "Min": null,
+              "Max": null,
+              "Applied": false,
+              "Count": 1,
+              "Statement": null,
+              "DisplayCoachMarks": false
+            }
+          ]
+        },
+        {
+          "Alphabet": "M",
+          "Filters": []
+        },
+        {
+          "Alphabet": "N",
+          "Filters": []
+        },
+        {
+          "Alphabet": "O",
+          "Filters": []
+        },
+        {
+          "Alphabet": "P",
+          "Filters": []
+        },
+        {
+          "Alphabet": "Q",
+          "Filters": []
+        },
+        {
+          "Alphabet": "R",
+          "Filters": []
+        },
+        {
+          "Alphabet": "S",
+          "Filters": []
+        },
+        {
+          "Alphabet": "T",
+          "Filters": []
+        },
+        {
+          "Alphabet": "U",
+          "Filters": []
+        },
+        {
+          "Alphabet": "V",
+          "Filters": []
+        },
+        {
+          "Alphabet": "W",
+          "Filters": []
+        },
+        {
+          "Alphabet": "X",
+          "Filters": []
+        },
+        {
+          "Alphabet": "Y",
+          "Filters": []
+        },
+        {
+          "Alphabet": "Z",
+          "Filters": []
+        }
+      ],
+      "State": "Closed",
+      "Rank": 4,
+      "AdditionalResults": false,
+      "DesignType": "Default",
+      "ShowFilter": true,
+      "Statement": "<div style=\"display:flex; flex-direction:row; align-items:flex-start; padding:16px; gap:16px; border-radius:8px; background-color:rgb(237, 245, 250); margin-bottom: 20px;\"><i style=\"display: flex;\" class=\"iconNoti-Info_Circle_Filled hide-in-mobile\" aria-label=\"information\"><i class=\"path1 icon\"></i> <i class=\"path2 icon\"></i><i class=\"path3 icon\"></i></i><div><p class=\"hide-in-mobile\" style=\"font-weight: 500; font-size: 14px; line-height: 20px; color: rgba(58, 71, 78); align-self: stretch; margin-bottom: 8px;\">Filters are a guide only</p><span style=\"font-weight: 400; font-size: 14px; line-height: 20px;\">Please always check the product label or enquire with the manufacturer before consuming.<br><a aria-label=\"Learn about our filters curated by SpoonGuru, This opens a new tab\" href=\"https://www.woolworths.com.au/shop/discover/healthy-eating/allergies-and-intolerances/filters\" target=\"_blank\">Learn about our filters  <i aria-hidden=\"true\" class=\"iconAct-External_Link\"></i></a></span></div><div style=\"align-items: top;\" aria-label=\"Powered by Spoon Guru\"><img aria-hidden=\"true\" class=\"hide-in-mobile\" src=\"https://uatcdn0.woolworths.media/wowssr/a10/browser/assets/images/search/spoon-guru.png\" alt=\"Powered by Spoon Guru\" style=\"height: 24px; width: 66px; display: block;\"/></div></div>",
+      "DisplayCoachMarks": false,
+      "DisplayIcons": false
+    },
+    {
+      "Name": "Healthstar",
+      "DisplayName": "Health Star Rating",
+      "Type": "Multi",
+      "FilterType": "Term",
+      "FilterDataType": "String",
+      "Results": null,
+      "ResultsGrouped": [
+        {
+          "Alphabet": "0-9",
+          "Filters": [
+            {
+              "Name": "3",
+              "Term": "3",
+              "ExtraOutputFields": {},
+              "Min": null,
+              "Max": null,
+              "Applied": false,
+              "Count": 1,
+              "Statement": null,
+              "DisplayCoachMarks": false
+            },
+            {
+              "Name": "5",
+              "Term": "5",
+              "ExtraOutputFields": {},
+              "Min": null,
+              "Max": null,
+              "Applied": false,
+              "Count": 1,
+              "Statement": null,
+              "DisplayCoachMarks": false
+            }
+          ]
+        },
+        {
+          "Alphabet": "A",
+          "Filters": []
+        },
+        {
+          "Alphabet": "B",
+          "Filters": []
+        },
+        {
+          "Alphabet": "C",
+          "Filters": []
+        },
+        {
+          "Alphabet": "D",
+          "Filters": []
+        },
+        {
+          "Alphabet": "E",
+          "Filters": []
+        },
+        {
+          "Alphabet": "F",
+          "Filters": []
+        },
+        {
+          "Alphabet": "G",
+          "Filters": []
+        },
+        {
+          "Alphabet": "H",
+          "Filters": []
+        },
+        {
+          "Alphabet": "I",
+          "Filters": []
+        },
+        {
+          "Alphabet": "J",
+          "Filters": []
+        },
+        {
+          "Alphabet": "K",
+          "Filters": []
+        },
+        {
+          "Alphabet": "L",
+          "Filters": []
+        },
+        {
+          "Alphabet": "M",
+          "Filters": []
+        },
+        {
+          "Alphabet": "N",
+          "Filters": []
+        },
+        {
+          "Alphabet": "O",
+          "Filters": []
+        },
+        {
+          "Alphabet": "P",
+          "Filters": []
+        },
+        {
+          "Alphabet": "Q",
+          "Filters": []
+        },
+        {
+          "Alphabet": "R",
+          "Filters": []
+        },
+        {
+          "Alphabet": "S",
+          "Filters": []
+        },
+        {
+          "Alphabet": "T",
+          "Filters": []
+        },
+        {
+          "Alphabet": "U",
+          "Filters": []
+        },
+        {
+          "Alphabet": "V",
+          "Filters": []
+        },
+        {
+          "Alphabet": "W",
+          "Filters": []
+        },
+        {
+          "Alphabet": "X",
+          "Filters": []
+        },
+        {
+          "Alphabet": "Y",
+          "Filters": []
+        },
+        {
+          "Alphabet": "Z",
+          "Filters": []
+        }
+      ],
+      "State": "Closed",
+      "Rank": 5,
+      "AdditionalResults": false,
+      "DesignType": "Default",
+      "ShowFilter": true,
+      "Statement": null,
+      "DisplayCoachMarks": false,
+      "DisplayIcons": false
+    }
+  ],
+  "HasTobaccoItems": false,
+  "Passes": null,
+  "SuggestedTerm": null,
+  "FacetFilters": null
+}
