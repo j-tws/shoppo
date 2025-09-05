@@ -21,7 +21,6 @@
 </section>
 
 <section class="flex w-full max-w-4xl flex-col gap-4 mx-auto">
-  <% if @products %>
     <% @products.each do |product| %>
       <div class="card card-border bg-base-100 flex flex-row shadow-sm">
         <img
@@ -41,5 +40,4 @@
         </div>
       </div>
     <% end %>
-  <% end %>
 </section>

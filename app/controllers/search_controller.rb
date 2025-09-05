@@ -2,35 +2,13 @@ class SearchController < ApplicationController
   CONTENT_URL = "https://cdn0.woolworths.media"
 
   def index
-    wooly_connection = Faraday.new(
-      url: "https://www.woolworths.com.au",
-      headers: {
-        "User-Agent": "Mozilla/5.0"
-      }
-    )
+    @products = if search_params.present?
+      client = WooliesClient.new(user_agent: request.user_agent)
 
-    initial_response = wooly_connection.get("/")
-    cookie = initial_response.headers["set-cookie"]
+      search_response = client.search_products(search_params)
+      products_json = JSON.parse(search_response.body)["Products"].to_a
 
-    search_response = wooly_connection.get("/apis/ui/Search/products",
-      {
-        searchTerm: search_params,
-        isSpecial: true,
-        pageSize: 30
-      },
-      {
-        "Cookie": cookie,
-        "User-Agent": "Mozilla/5.0",
-        "Accept": "application/json, text/plain, */*"
-      }
-    )
-
-    products_json = JSON.parse(search_response.body)["Products"]
-
-    @products = if products_json.present?
-      products_json.map do |product|
-        ProductPresenter.new(product_attributes(product))
-      end
+      products_json.map { ProductPresenter.new(product_attributes(it)) }
     else
       []
     end
