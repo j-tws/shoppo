@@ -1,0 +1,45 @@
+<section class="py-8 px-4 mx-auto flex justify-center">
+  <%= form_with url: "/search", method: :get, class: "flex" do |form| %>
+    <%= form.label :products_search, class: "input mx-3" do %>
+      <svg class="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <g
+          stroke-linejoin="round"
+          stroke-linecap="round"
+          stroke-width="2.5"
+          fill="none"
+          stroke="currentColor"
+        >
+          <circle cx="14" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </g>
+      </svg>
+      <%= form.search_field :products_search, placeholder: "Search products here..." %>
+    <% end %>
+    <%= form.submit "Find sales", class: "btn btn-neutral" %>
+
+  <% end %>
+</section>
+
+<section class="flex w-full max-w-4xl flex-col gap-4 mx-auto">
+  <% if @products %>
+    <% @products.each do |product| %>
+      <div class="card card-border bg-base-100 flex flex-row shadow-sm">
+        <img
+          class="w-60 p-5"
+          src=<%= product.product_image %>
+          alt=<%= product.name %> />
+        <img src=<%= product.promo_image_path %> alt="" class="absolute w-20 m-4">
+        <div class="card-body">
+          <h2 class="card-title"><%= product.name %></h2>
+          <h3 class="text-base font-medium items-center align-center">
+            $<%= sprintf("%.2f", product.sale_price) %>
+            <span class="p-2 font-light underline decoration-pink-500">
+              Save $<%= sprintf("%.2f", product.savings_amount) %>
+            </span>  
+          </h3>
+          <p class="font-extralight text-gray-700">Was $<%= sprintf("%.2f", product.before_price) %></p>
+        </div>
+      </div>
+    <% end %>
+  <% end %>
+</section>
