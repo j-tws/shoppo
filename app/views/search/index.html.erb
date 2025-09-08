@@ -30,13 +30,20 @@
       <img src=<%= product.promo_image_path %> alt="" class="absolute w-20 m-4">
       <div class="card-body">
         <h2 class="card-title"><%= product.name %></h2>
-        <h3 class="text-base font-medium items-center align-center">
-          $<%= sprintf("%.2f", product.sale_price) %>
-          <span class="p-2 font-light underline decoration-pink-500">
-            Save $<%= sprintf("%.2f", product.savings_amount) %>
-          </span>  
-        </h3>
-        <p class="font-extralight text-gray-700">Was $<%= sprintf("%.2f", product.before_price) %></p>
+        <% if product.multibuy_data %>
+          <h3 class="text-base font-medium items-center align-center">
+            <%= product.multibuy_format %>
+          </h3>
+          <p class="font-extralight text-gray-700">Was <%= product.original_cup_string %></p>
+        <% else %>
+          <h3 class="text-base font-medium items-center align-center">
+            $<%= sprintf("%.2f", product.sale_price) %>
+            <span class="p-2 font-light underline decoration-pink-500">
+              Save $<%= sprintf("%.2f", product.savings_amount) %>
+            </span>  
+          </h3>
+          <p class="font-extralight text-gray-700">Was $<%= sprintf("%.2f", product.before_price) %></p>
+        <% end %>
       </div>
     </div>
   <% end %>
