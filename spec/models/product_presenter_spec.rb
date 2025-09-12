@@ -16,6 +16,7 @@ RSpec.describe(ProductPresenter, type: :model) do
         is_on_special: true,
         in_store_is_on_special: true,
         is_edr_special: false,
+        is_in_stock: true,
         multibuy_data: nil,
         original_cup_string: "$2.95 / 1L",
         cup_measure: "1L",

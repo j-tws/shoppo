@@ -10,6 +10,7 @@ class ProductPresenter
   attribute :is_online_only, :boolean
   attribute :is_on_special, :boolean
   attribute :in_store_is_on_special, :boolean
+  attribute :is_in_stock, :boolean
   attribute :is_edr_special, :boolean
   attribute :multibuy_data # hash structure
   attribute :original_cup_string, :string
@@ -38,6 +39,7 @@ class ProductPresenter
       is_on_special: product_info["IsOnSpecial"],
       in_store_is_on_special: product_info["InstoreIsOnSpecial"],
       is_edr_special: product_info["IsEdrSpecial"],
+      is_in_stock: product_info["IsInStock"],
       original_cup_string: product_info["CupString"],
       cup_price: product_info["CupPrice"],
       cup_measure: product_info["CupMeasure"],

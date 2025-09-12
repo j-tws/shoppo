@@ -27,10 +27,14 @@
         class="w-60 p-5"
         src=<%= product.product_image %>
         alt=<%= product.name %> />
-      <img src=<%= product.promo_image_path %> alt="" class="absolute w-20 m-4">
+      <% if product.promo_image_path %>
+        <img src=<%= product.promo_image_path %> alt="" class="absolute w-20 m-4">
+      <% end %>
       <div class="card-body">
         <h2 class="card-title"><%= product.name %></h2>
-        <% if product.multibuy_data %>
+        <% if !product.is_in_stock %>
+          <h3>Sorry, this product is not in stock :(</h3>
+        <% elsif product.multibuy_data %>
           <h3 class="text-base font-medium items-center align-center">
             <%= product.multibuy_format %>
           </h3>
