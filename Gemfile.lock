@@ -462,6 +462,7 @@ DEPENDENCIES
   debug
   factory_bot_rails (~> 6.5)
   faraday (~> 2.13)
+  ferrum (~> 0.17.1)
   importmap-rails
   jbuilder
   kamal
