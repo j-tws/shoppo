@@ -36,9 +36,8 @@
           <h3>Sorry, this product is not in stock :(</h3>
         <% elsif product.multibuy_data %>
           <h3 class="text-base font-medium items-center align-center">
-            <%= product.multibuy_format %>
+            <%= product.multibuy_description %>
           </h3>
-          <p class="font-extralight text-gray-700">Was <%= product.original_cup_string %></p>
         <% else %>
           <h3 class="text-base font-medium items-center align-center">
             $<%= sprintf("%.2f", product.sale_price) %>
@@ -46,7 +45,7 @@
               Save $<%= sprintf("%.2f", product.savings_amount) %>
             </span>  
           </h3>
-          <p class="font-extralight text-gray-700">Was $<%= sprintf("%.2f", product.before_price) %></p>
+          <p class="font-extralight text-gray-700">Was $<%= sprintf("%.2f", product.original_price) %></p>
         <% end %>
       </div>
     </div>
