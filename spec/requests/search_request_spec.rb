@@ -14,7 +14,7 @@ RSpec.describe(SearchController, type: :request) do
           [
             200,
             { "Content-Type": "application/json" },
-            File.read("spec/data/onion_response.json")
+            File.read("spec/data/ww_onion_response.json")
           ]
         end
       end

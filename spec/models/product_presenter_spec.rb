@@ -1,7 +1,7 @@
 RSpec.describe(ProductPresenter, type: :model) do
   describe ".from_product_json" do
     let(:example_product_json) do
-      file = File.read("spec/data/milk_response.json")
+      file = File.read("spec/data/ww_milk_response.json")
       JSON.parse(file)["Products"].first
     end
 
@@ -31,7 +31,7 @@ RSpec.describe(ProductPresenter, type: :model) do
 
   describe "#multibuy_format" do
     let(:example_multibuy_product_json) do
-      file = File.read("spec/data/onion_response.json")
+      file = File.read("spec/data/ww_onion_response.json")
       JSON.parse(file)["Products"].first
     end
 
