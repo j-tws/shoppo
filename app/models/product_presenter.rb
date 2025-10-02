@@ -1,5 +1,6 @@
 class ProductPresenter
-  CONTENT_URL = "https://cdn0.woolworths.media"
+  WOOLWORTHS_ASSET_URL = "https://cdn0.woolworths.media"
+  COLES_ASSET_URL = "https://cdn.productimages.coles.com.au/productimages"
 
   include ActiveModel::API
   include ActiveModel::Attributes
@@ -17,12 +18,12 @@ class ProductPresenter
   attribute :sale_price, :float
   attribute :promo_image_path, :string # mainly for ww, coles does not have
 
-  def self.from_product_json(product_json)
+  def self.from_woolworths_product_json(product_json)
     product_info = product_json["Products"].first
 
     promo_image = product_info.dig("ImageTag", "TagContent")
     promo_image_path = if promo_image.present?
-      CONTENT_URL + promo_image
+      WOOLWORTHS_ASSET_URL + promo_image
     else
       nil
     end
@@ -40,6 +41,23 @@ class ProductPresenter
       original_price: product_info["WasPrice"],
       sale_price: product_info["Price"],
       promo_image_path:
+    })
+  end
+
+  def self.from_coles_product_json(product_json)
+    new({
+      name: product_json["description"].titleize,
+      product_image: COLES_ASSET_URL + product_json["imageUris"].first["uri"],
+      is_in_stock: nil,
+      multibuy_description: product_json.dig("pricing", "offerDescription"),
+      multibuy_data: nil,
+      unit_price_sale: nil,
+      unit_price_before_sale: product_json.dig("pricing", "unit", "price"),
+      unit: product_json.dig("pricing", "unit", "ofMeasureUnits"),
+      savings_amount: product_json.dig("pricing", "saveAmount"),
+      original_price: product_json.dig("pricing", "was"),
+      sale_price: product_json.dig("pricing", "now"),
+      promo_image_path: nil
     })
   end
 end

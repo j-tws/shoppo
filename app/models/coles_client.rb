@@ -1,33 +1,32 @@
 class ColesClient
   BASE_URL = "https://www.coles.com.au"
+  ACCEPT_HEADER = "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
 
-  attr_accessor :connection
-
-  def initialize
+  def initialize(user_agent:)
     @connection = Faraday.new(
       url: BASE_URL,
       headers: {
-        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:143.0) Gecko/20100101 Firefox/143.0",
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        "User-Agent": user_agent,
+        "Accept": ACCEPT_HEADER
       }
     )
   end
 
-  def search_products(product_name)
-    @connection.get(search_product_path, { search: product_name })
+  def search_products(product_name, build_id)
+    @connection.get(search_product_path(build_id), { search: product_name })
+  end
+
+  def get_build_id
+    browser = Ferrum::Browser.new(headless: false)
+    browser.go_to(BASE_URL)
+
+    next_data_node = wait_for("script#__NEXT_DATA__")
+    JSON.parse(next_data_node.content)["buildId"]
+  ensure
+    browser.close
   end
 
   private
-
-  def get_build_id
-    @browser = Ferrum::Browser.new(headless: false)
-    @browser.go_to(BASE_URL)
-
-    next_data_node = wait_for("script#__NEXT_DATA__")
-    @build_id = JSON.parse(next_data_node.content)["buildId"]
-  ensure
-    @browser.close
-  end
 
   def wait_for(css)
     node = nil
@@ -40,11 +39,7 @@ class ColesClient
     node
   end
 
-  def build_id
-    @build_id ||= get_build_id
-  end
-
-  def search_product_path
+  def search_product_path(build_id)
     "/_next/data/#{build_id}/en/on-special.json"
   end
 end
