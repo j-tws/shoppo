@@ -16,73 +16,18 @@
       <%= form.search_field :products_search, placeholder: "Search products here..." %>
     <% end %>
     <%= form.submit "Find sales", class: "btn btn-neutral" %>
-
   <% end %>
 </section>
 
 <section class="flex flex-row w-full max-w-6xl gap-4 mx-auto">
   <div class="flex flex-col gap-4 basis-1/2">
-    <% @woolworths_products.each do |product| %>
-      <div class="card card-border bg-base-100 flex flex-row shadow-sm">
-        <img
-          class="w-60 p-5"
-          src=<%= product.product_image %>
-          alt=<%= product.name %> />
-        <% if product.promo_image_path %>
-          <img src=<%= product.promo_image_path %> alt="" class="absolute w-20 m-4">
-        <% end %>
-        <div class="card-body">
-          <h2 class="card-title"><%= product.name %></h2>
-          <% if !product.is_in_stock %>
-            <h3>Sorry, this product is not in stock :(</h3>
-          <% elsif product.multibuy_data %>
-            <h3 class="text-base font-medium items-center align-center">
-              <%= product.multibuy_description %>
-            </h3>
-          <% else %>
-            <h3 class="text-base font-medium items-center align-center">
-              $<%= sprintf("%.2f", product.sale_price) %>
-              <span class="p-2 font-light underline decoration-pink-500">
-                Save $<%= sprintf("%.2f", product.savings_amount) %>
-              </span>  
-            </h3>
-            <p class="font-extralight text-gray-700">Was $<%= sprintf("%.2f", product.original_price) %></p>
-          <% end %>
-        </div>
-      </div>
+    <% woolworths_products.each do |product| %>
+      <%= render partial: "product", locals: {product:} %>
     <% end %>
   </div>
   <div class="flex flex-col gap-4 basis-1/2">
-    <% @coles_products.each do |product| %>
-      <div class="card card-border bg-base-100 flex flex-row shadow-sm">
-        <img
-          class="w-60 p-5"
-          src=<%= product.product_image %>
-          alt=<%= product.name %> />
-        <% if product.promo_image_path %>
-          <img src=<%= product.promo_image_path %> alt="" class="absolute w-20 m-4">
-        <% end %>
-        <div class="card-body">
-          <h2 class="card-title"><%= product.name %></h2>
-          <% if product.is_in_stock  %>
-            <h3>Sorry, this product is not in stock :(</h3>
-          <% elsif product.multibuy_description %>
-            <h3 class="text-base font-medium items-center align-center">
-              <%= product.multibuy_description %>
-            </h3>
-          <% else %>
-            <h3 class="text-base font-medium items-center align-center">
-              $<%= sprintf("%.2f", product.sale_price) %>
-              <% if product.savings_amount %>
-                <span class="p-2 font-light underline decoration-pink-500">
-                  Save $<%= sprintf("%.2f", product.savings_amount) %>
-                </span>  
-              <% end %>
-            </h3>
-            <p class="font-extralight text-gray-700">Was $<%= sprintf("%.2f", product.original_price) %></p>
-          <% end %>
-        </div>
-      </div>
+    <% coles_products.each do |product| %>
+      <%= render partial: "product", locals: {product:} %>
     <% end %>
   </div>
 </section>
