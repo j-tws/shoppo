@@ -9,4 +9,10 @@ class ApplicationController < ActionController::Base
   def current_account
     @current_account ||= Account.find_by(id: session[:account_id])
   end
+
+  def authenticate_user!
+    unless current_account
+      redirect_to root_path
+    end
+  end
 end

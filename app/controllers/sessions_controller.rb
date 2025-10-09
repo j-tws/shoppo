@@ -6,7 +6,7 @@ class SessionsController < ApplicationController
 
     if account.valid?
       session[:account_id] = account.id
-      redirect_to root_path
+      redirect_to search_path
     end
   end
 

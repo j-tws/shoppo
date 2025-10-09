@@ -1,4 +1,6 @@
 class SearchController < ApplicationController
+  before_action :authenticate_user!
+
   helper_method :woolworths_products, :coles_products
 
   private
