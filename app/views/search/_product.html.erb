@@ -11,7 +11,7 @@
     <h2 class="card-title"><%= product.name %></h2>
     <% if product.is_in_stock == false %>
       <h3>Sorry, this product is not in stock :(</h3>
-    <% elsif product.multibuy_data %>
+    <% elsif product.multibuy_data || product.multibuy_description %>
       <h3 class="text-base font-medium items-center align-center">
         <%= product.multibuy_description %>
       </h3>
