@@ -17,13 +17,13 @@ class ColesClient
   end
 
   def get_build_id
-    browser = Ferrum::Browser.new(headless: false)
-    browser.go_to(BASE_URL)
+    @browser = Ferrum::Browser.new(headless: false)
+    @browser.go_to(BASE_URL)
 
     next_data_node = wait_for("script#__NEXT_DATA__")
     JSON.parse(next_data_node.content)["buildId"]
   ensure
-    browser.close
+    @browser.close
   end
 
   private

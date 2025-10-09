@@ -20,14 +20,20 @@
 </section>
 
 <section class="flex flex-row w-full max-w-6xl gap-4 mx-auto">
-  <div class="flex flex-col gap-4 basis-1/2">
-    <% woolworths_products.each do |product| %>
-      <%= render partial: "product", locals: {product:} %>
+  <div class="p-5 flex flex-col gap-4 basis-1/2">
+    <% if woolworths_products.present? %>
+      <%= render partial: "products_collection", locals: {
+        origin: "Woolworths",
+        products: woolworths_products
+      } %>
     <% end %>
   </div>
-  <div class="flex flex-col gap-4 basis-1/2">
-    <% coles_products.each do |product| %>
-      <%= render partial: "product", locals: {product:} %>
+  <div class="p-5 flex flex-col gap-4 basis-1/2">
+    <% if coles_products.present? %>
+      <%= render partial: "products_collection", locals: {
+        origin: "Coles",
+        products: coles_products
+      } %>
     <% end %>
   </div>
 </section>

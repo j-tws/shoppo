@@ -1,0 +1,8 @@
+<%# locals: (origin:, products:) %>
+<h2 class="text-3xl font-bold"><%= origin %></h2>
+<p>Displaying <%= products.length %> products</p>
+<div class="h-[70vh] overflow-scroll border-2 border-gray-300 rounded-lg">
+  <% products.each do |product| %>
+    <%= render partial: "product", locals: {product:} %>
+  <% end %>
+</div>
