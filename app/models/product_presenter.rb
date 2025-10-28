@@ -22,6 +22,7 @@ class ProductPresenter
   attribute :sale_price, :float
   attribute :promo_image_path, :string # mainly for ww, coles does not have
   attribute :retailer, :string
+  attribute :price_description, :string # only for coles
 
   def self.from_woolworths_product_json(product_json)
     product_info = product_json["Products"].first
@@ -54,17 +55,18 @@ class ProductPresenter
     new({
       name: product_json["description"].titleize,
       product_image: COLES_ASSET_URL + product_json["imageUris"].first["uri"],
-      is_in_stock: nil,
       multibuy_description: product_json.dig("pricing", "offerDescription"),
-      multibuy_data: nil,
-      unit_price_sale: nil,
       unit_price_before_sale: product_json.dig("pricing", "unit", "price"),
       unit: product_json.dig("pricing", "unit", "ofMeasureUnits"),
       savings_amount: product_json.dig("pricing", "saveAmount"),
       original_price: product_json.dig("pricing", "was"),
       sale_price: product_json.dig("pricing", "now"),
-      promo_image_path: nil,
+      price_description: product_json.dig("pricing", "priceDescription"),
       retailer: RETAILERS[:coles]
     })
+  end
+
+  def sale_description
+    price_description || "Special"
   end
 end

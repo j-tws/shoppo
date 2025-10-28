@@ -4,6 +4,13 @@
     class="w-60 p-5"
     src=<%= product.product_image %>
     alt=<%= product.name %> />
+  <% if product.retailer == "coles" %>
+    <div class="flex absolute m-4 w-20 h-20 border-5 border-red-700 rounded-full bg-white items-center justify-center">
+      <p class="font-extrabold">
+        <%= product.sale_description %>
+      </p>
+    </div>
+  <% end %>
   <% if product.promo_image_path %>
     <img src=<%= product.promo_image_path %> alt="" class="absolute w-20 m-4">
   <% end %>
