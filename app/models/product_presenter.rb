@@ -1,4 +1,8 @@
 class ProductPresenter
+  RETAILERS = {
+    woolworths: "ww",
+    coles: "coles"
+  }.freeze
   WOOLWORTHS_ASSET_URL = "https://cdn0.woolworths.media"
   COLES_ASSET_URL = "https://cdn.productimages.coles.com.au/productimages"
 
@@ -17,6 +21,7 @@ class ProductPresenter
   attribute :original_price, :float
   attribute :sale_price, :float
   attribute :promo_image_path, :string # mainly for ww, coles does not have
+  attribute :retailer, :string
 
   def self.from_woolworths_product_json(product_json)
     product_info = product_json["Products"].first
@@ -40,7 +45,8 @@ class ProductPresenter
       savings_amount: product_info["SavingsAmount"],
       original_price: product_info["WasPrice"],
       sale_price: product_info["Price"],
-      promo_image_path:
+      promo_image_path:,
+      retailer: RETAILERS[:woolworths]
     })
   end
 
@@ -57,7 +63,8 @@ class ProductPresenter
       savings_amount: product_json.dig("pricing", "saveAmount"),
       original_price: product_json.dig("pricing", "was"),
       sale_price: product_json.dig("pricing", "now"),
-      promo_image_path: nil
+      promo_image_path: nil,
+      retailer: RETAILERS[:coles]
     })
   end
 end

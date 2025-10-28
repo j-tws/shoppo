@@ -1,8 +1,12 @@
 <%# locals: (origin:, products:) %>
 <h2 class="text-3xl font-bold"><%= origin %></h2>
-<p>Displaying <%= products.length %> products</p>
-<div class="h-[70vh] flex flex-col gap-5 overflow-scroll border-2 border-gray-300 rounded-lg">
-  <% products.each do |product| %>
-    <%= render partial: "product", locals: {product:} %>
-  <% end %>
-</div>
+<% if products.present? %>
+  <p>Displaying <%= products.length %> products</p>
+  <div class="h-[70vh] flex flex-col gap-5 overflow-scroll border-2 border-gray-300 rounded-lg">
+    <% products.each do |product| %>
+      <%= render partial: "product", locals: {product:} %>
+    <% end %>
+  </div>
+<% else %>
+  <p>No products on sale to display :(</p>
+<% end %>
