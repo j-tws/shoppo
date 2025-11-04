@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2025_08_05_120838) do
+ActiveRecord::Schema[8.0].define(version: 2025_10_28_112247) do
   create_table "accounts", force: :cascade do |t|
     t.string "name"
     t.string "email"
@@ -19,4 +19,20 @@ ActiveRecord::Schema[8.0].define(version: 2025_08_05_120838) do
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
   end
+
+  create_table "cart_items", force: :cascade do |t|
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.string "name"
+    t.string "image_path"
+    t.string "retailer"
+    t.float "original_price"
+    t.float "sale_price"
+    t.float "savings_amount"
+    t.string "multibuy_data"
+    t.integer "account_id"
+    t.index ["account_id"], name: "index_cart_items_on_account_id"
+  end
+
+  add_foreign_key "cart_items", "accounts"
 end

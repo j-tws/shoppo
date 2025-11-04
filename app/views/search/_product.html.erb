@@ -33,5 +33,15 @@
       </h3>
       <p class="font-extralight text-gray-700">Was $<%= sprintf("%.2f", product.original_price) %></p>
     <% end %>
+    <%= form_with url: cart_items_path, scope: :cart_item do |builder| %>
+      <%= builder.hidden_field :name, value: product.name %>
+      <%= builder.hidden_field :image_path, value: product.product_image %>
+      <%= builder.hidden_field :retailer, value: product.retailer %>
+      <%= builder.hidden_field :original_price, value: product.original_price %>
+      <%= builder.hidden_field :sale_price, value: product.sale_price %>
+      <%= builder.hidden_field :savings_amount, value: product.savings_amount %>
+      <%= builder.hidden_field :multibuy_data, value: product.multibuy_data %>
+      <%= builder.submit "Add to cart", class: "btn btn-sm" %>
+    <% end %>
   </div>
 </div>

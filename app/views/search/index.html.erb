@@ -1,3 +1,9 @@
+<% if flash[:success] %>
+  <%= render partial: "flashes/success" %>
+<% elsif flash[:warn] %>
+  <%= render partial: "flashes/warn" %>
+<% end %>
+
 <section class="py-8 px-4 mx-auto flex justify-center">
   <%= form_with url: "/search", method: :get, class: "flex" do |form| %>
     <%= form.label :products_search, class: "input mx-3" do %>
