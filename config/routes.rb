@@ -8,5 +8,5 @@ Rails.application.routes.draw do
   get "/auth/:provider/callback" => "sessions#omniauth"
   get "/search" => "search#index"
   delete "/logout" => "sessions#destroy"
-  resources :cart_items, only: [ :create ]
+  resources :cart_items, only: [ :create, :destroy ]
 end

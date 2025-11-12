@@ -49,19 +49,22 @@
     <ul class="list bg-base-100 rounded-box shadow-md min-h-full w-96 p-4">
       <li class="p-4 pb-2 text-xs opacity-60 tracking-wide">Your saved items</li>
       <% account_cart_items.each do |cart_item| %>
-        <li class="list-row">
+        <%= turbo_frame_tag cart_item do %>
+          <li class="list-row">
             <%= image_tag(cart_item.image_path, class: "size-10 rounded-box") %>
-          <div>
-            <p class="font-semibold"><%= cart_item.name %></p>
-            <% if cart_item.multibuy_data.present? %>
-              <p><%= cart_item.multibuy_data %></p>
-            <% else %>
-              <p class="font-semibold">$<%= sprintf("%.2f", cart_item.sale_price) %></p>
-              <p class="text-sm">Was $<%= sprintf("%.2f", cart_item.original_price) %>, you saved $<%= sprintf("%.2f", cart_item.savings_amount) %></p>
-            <% end %>
-            <p class="text-xs uppercase font-semibold opacity-60"><%= cart_item.retailer %></p>
-          </div>
-        </li>
+            <div>
+              <p class="font-semibold"><%= cart_item.name %></p>
+              <% if cart_item.multibuy_data.present? %>
+                <p><%= cart_item.multibuy_data %></p>
+              <% else %>
+                <p class="font-semibold">$<%= sprintf("%.2f", cart_item.sale_price) %></p>
+                <p class="text-sm">Was $<%= sprintf("%.2f", cart_item.original_price) %>, you saved $<%= sprintf("%.2f", cart_item.savings_amount) %></p>
+              <% end %>
+              <p class="text-xs uppercase font-semibold opacity-60"><%= cart_item.retailer %></p>
+            </div>
+            <%= button_to "🗑", cart_item_path(cart_item.id), method: :delete, class: "btn btn-xs btn-soft btn-error" %>
+          </li>
+        <% end %>
       <% end %>
     </ul>
   </div>

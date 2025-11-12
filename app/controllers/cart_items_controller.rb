@@ -11,6 +11,19 @@ class CartItemsController < ApplicationController
     redirect_back_or_to search_path
   end
 
+  def destroy
+    cart_item_id = params.expect(:id)
+
+    cart_item = @current_account.cart_items.find(cart_item_id)
+    cart_item.destroy
+
+    respond_to do |format|
+      format.turbo_stream do
+        render turbo_stream: turbo_stream.remove(cart_item)
+      end
+    end
+  end
+
   def cart_item_params
     params.expect(
       cart_item: [
