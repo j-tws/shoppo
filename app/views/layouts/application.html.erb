@@ -23,9 +23,9 @@
   </head>
 
   <body class="p-5">
-    <header class="flex justify-end items-center">
+    <header class="flex justify-end gap-3 items-center">
       <% if current_account %>
-        <p class="mx-5">Hello 👋 <%= current_account.name %></p>
+        <p>Hello 👋 <%= current_account.name %></p>
         <%= button_to "Log out", "/logout", method: :delete, class: "btn bg-white text-black border-[#e5e5e5]" %>
       <% else %>
         <%= button_to "/auth/google_oauth2", data: { turbo: "false" }, class: "btn bg-white text-black border-[#e5e5e5]" do %>

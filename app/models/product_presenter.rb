@@ -1,6 +1,6 @@
 class ProductPresenter
   RETAILERS = {
-    woolworths: "ww",
+    woolworths: "woolworths",
     coles: "coles"
   }.freeze
   WOOLWORTHS_ASSET_URL = "https://cdn0.woolworths.media"

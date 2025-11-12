@@ -1,7 +1,7 @@
 class SearchController < ApplicationController
   before_action :authenticate_user!
 
-  helper_method :woolworths_products, :coles_products
+  helper_method :woolworths_products, :coles_products, :account_cart_items
 
   private
 
@@ -28,6 +28,10 @@ class SearchController < ApplicationController
     search_response = coles_client.search_products(search_params, session[:coles_build_id])
     coles_products_json = JSON.parse(search_response.body)["pageProps"]["searchResults"]["results"]
     coles_products_json.filter_map { ProductPresenter.from_coles_product_json(it) if it["_type"] == "PRODUCT" }
+  end
+
+  def account_cart_items
+    @account_cart_items ||= current_account.cart_items
   end
 
   def search_params
