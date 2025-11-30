@@ -12,34 +12,9 @@ class ColesClient
     )
   end
 
-  def search_products(product_name, build_id)
-    @connection.get(search_product_path(build_id), { search: product_name })
-  end
+  def search_products(product_name)
+    product_path = "/_next/data/#{ColesBuildId.last.value}/en/on-special.json"
 
-  def get_build_id
-    @browser = Ferrum::Browser.new(headless: false)
-    @browser.go_to(BASE_URL)
-
-    next_data_node = wait_for("script#__NEXT_DATA__")
-    JSON.parse(next_data_node.content)["buildId"]
-  ensure
-    @browser.close
-  end
-
-  private
-
-  def wait_for(css)
-    node = nil
-    while node.nil?
-      doc = Nokogiri::HTML5.parse(@browser.body)
-      node = doc.at_css(css)
-      sleep 0.1
-    end
-
-    node
-  end
-
-  def search_product_path(build_id)
-    "/_next/data/#{build_id}/en/on-special.json"
+    @connection.get(product_path, { search: product_name })
   end
 end
