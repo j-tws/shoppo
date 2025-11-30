@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2025_10_28_112247) do
+ActiveRecord::Schema[8.0].define(version: 2025_11_28_065714) do
   create_table "accounts", force: :cascade do |t|
     t.string "name"
     t.string "email"
@@ -32,6 +32,10 @@ ActiveRecord::Schema[8.0].define(version: 2025_10_28_112247) do
     t.string "multibuy_data"
     t.integer "account_id"
     t.index ["account_id"], name: "index_cart_items_on_account_id"
+  end
+
+  create_table "coles_build_ids", force: :cascade do |t|
+    t.string "value", null: false
   end
 
   add_foreign_key "cart_items", "accounts"
