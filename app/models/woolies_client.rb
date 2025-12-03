@@ -5,13 +5,18 @@ class WooliesClient
   SEARCH_PRODUCTS_PATH = "/apis/ui/Search/products"
   ACCEPT_HEADER = "application/json, text/plain, */*"
   ACCEPT_LANGUAGE = "en,en-US;q=0.7,el;q=0.3"
+  BASE_ACCEPT_HEADER = "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+
+  attr_accessor :connection
 
   def initialize(user_agent:)
     @connection = Faraday.new(
       url: BASE_URL,
       headers: {
         "User-Agent": user_agent,
-        "Accept-Language": ACCEPT_LANGUAGE
+        "Accept-Language": ACCEPT_LANGUAGE,
+        "Accept": BASE_ACCEPT_HEADER,
+        "Connection": "keep-alive"
       }
     )
   end
