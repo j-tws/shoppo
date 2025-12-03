@@ -5,7 +5,7 @@ class ColesBuildId < ApplicationRecord
   private
 
   def only_one_record
-    if ColesBuildId.count >= 1
+    if ColesBuildId.count >= 1 && !persisted?
       errors.add(:value, "There can only be one Coles Build ID")
     end
   end
