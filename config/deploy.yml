@@ -8,7 +8,7 @@ image: jtws10/shoppo
 servers:
   web:
     hosts:
-      - 3.26.240.56
+      - 3.27.56.137
 
   # job:
   #   hosts:

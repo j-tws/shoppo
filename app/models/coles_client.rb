@@ -5,6 +5,8 @@ class ColesClient
   class InvalidBuildId < StandardError; end
   class RetryExceededError < StandardError; end
 
+  attr_accessor :connection
+
   def initialize(user_agent:)
     @connection = Faraday.new(
       url: BASE_URL,
@@ -19,7 +21,12 @@ class ColesClient
     # chances are build ID have changed
     retryable do
       product_path = "/_next/data/#{ColesBuildId.last.reload.value}/en/on-special.json"
-      response = @connection.get(product_path, { search: product_name })
+      response = @connection.get(product_path,
+        { search: product_name },
+        {
+          "Accept": "application/json, text/plain, */*"
+        }
+      )
       if response.status == 404
         raise InvalidBuildId
       else
