@@ -8,8 +8,17 @@ class ColesClient
   attr_accessor :connection
 
   def initialize(user_agent:)
+    resi_proxy = Rails.application.credentials.proxy
+
+    proxy_url = URI::HTTP.build(
+      host: resi_proxy[:hostname],
+      port: resi_proxy[:port],
+      userinfo: "#{resi_proxy[:username]}:#{resi_proxy[:password]}"
+    ).to_s
+
     @connection = Faraday.new(
       url: BASE_URL,
+      proxy: proxy_url,
       headers: {
         "User-Agent": user_agent,
         "Accept": ACCEPT_HEADER
