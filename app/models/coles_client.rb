@@ -36,7 +36,8 @@ class ColesClient
           "Accept": "application/json, text/plain, */*"
         }
       )
-      if response.status == 404
+
+      if response&.status == 404
         raise InvalidBuildId
       else
         response

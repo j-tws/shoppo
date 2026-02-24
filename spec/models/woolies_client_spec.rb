@@ -8,7 +8,10 @@ RSpec.describe(WooliesClient, type: :model) do
         {
           url: "https://www.woolworths.com.au",
           headers: {
-            "User-Agent": "some-agent"
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "User-Agent": "some-agent",
+            "Accept-Language": "en,en-US;q=0.7,el;q=0.3",
+            "Connection": "keep-alive"
           }
         }
       )

@@ -32,6 +32,7 @@ RSpec.describe(SearchController, type: :request) do
   describe("GET /search") do
     context "when search params is not provided" do
       it "returns 200 with search field response" do
+        sign_in
         get "/search"
 
         expect(response.status).to eq(200)
@@ -43,10 +44,8 @@ RSpec.describe(SearchController, type: :request) do
       it "returns 200 with product names on page" do
         allow(Faraday).to receive(:new).and_return(mock_connection)
 
-        allow_any_instance_of(SearchController).to receive(:session).and_return({
-          coles_build_id: "some-build-id"
-        })
-
+        FactoryBot.create(:coles_build_id, value: "some-build-id")
+        sign_in
         get "/search", params: { products_search: "blargh item" }
 
         expect(response.status).to eq(200)

@@ -14,7 +14,7 @@ RSpec.describe PagesController, type: :request do
 
         subject
         expect(response.status).to eq(302)
-        expect(response.redirect_path).to eq(search_url)
+        expect(response.redirect_url).to eq(search_url)
       end
     end
 

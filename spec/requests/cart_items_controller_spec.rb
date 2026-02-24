@@ -13,14 +13,19 @@ RSpec.describe(CartItemsController, type: :request) do
       it "saves account's cart item" do
         params = {
           cart_item: {
-            name: "orange 1kg pack"
+            name: "orange 1kg pack",
+            image_path: "http://www.example.com/images/picture.jpg",
+            sale_price: 3,
+            original_price: 5,
+            savings_amount: 2,
+            retailer: "bestest retailer"
           }
         }
-        log_in
+        sign_in
 
         post "/cart_items", params: params
-
         follow_redirect!
+
         expect(response.body).to include("You have added orange 1kg pack to your shopping cart!")
         expect(Account.last.cart_items.last.name).to eq("orange 1kg pack")
       end
@@ -29,10 +34,15 @@ RSpec.describe(CartItemsController, type: :request) do
         it "fail saving cart item and show error message" do
           params = {
             cart_item: {
-              name: "orange 1kg pack"
+              name: "orange 1kg pack",
+              image_path: "http://www.example.com/images/picture.jpg",
+              sale_price: 3,
+              original_price: 5,
+              savings_amount: 2,
+              retailer: "bestest retailer"
             }
           }
-          log_in
+          sign_in
 
           post "/cart_items", params: params
           follow_redirect!
@@ -45,26 +55,5 @@ RSpec.describe(CartItemsController, type: :request) do
         end
       end
     end
-  end
-
-  def log_in
-    OmniAuth.config.test_mode = true
-    OmniAuth.config.mock_auth[:google_oauth2] = OmniAuth::AuthHash.new(
-      {
-        provider: "google_oauth2",
-        uid: '12345',
-        info: {
-          "name" => "John Smith",
-          "email" => "john.smith@gmail.com",
-          "unverified_email" => "john.smith@gmail.com",
-          "email_verified" => true,
-          "first_name" => "John",
-          "last_name" => "Smith"
-        }
-      }
-    )
-
-    Rails.application.env_config["omniauth.auth"] = OmniAuth.config.mock_auth[:google_oauth2]
-    get "/auth/google_oauth2/callback"
   end
 end
