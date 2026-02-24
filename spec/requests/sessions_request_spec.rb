@@ -1,30 +1,12 @@
 RSpec.describe(SessionsController, type: :request) do
   describe "#omniauth" do
-    subject { get "/auth/google_oauth2/callback" }
-
     context "when authenticated account does not exist in application" do
-      it "creates a account and a session of the created account" do
-        OmniAuth.config.test_mode = true
-        OmniAuth.config.mock_auth[:google_oauth2] = OmniAuth::AuthHash.new(
-          {
-            provider: "google_oauth2",
-            uid: '12345',
-            info: {
-              "name" => "John Smith",
-              "email" => "john.smith@gmail.com",
-              "unverified_email" => "john.smith@gmail.com",
-              "email_verified" => true,
-              "first_name" => "John",
-              "last_name" => "Smith"
-            }
-          }
-        )
+      it "creates a new account" do
+        expect { sign_in }.to change(Account, :count).by(1)
+      end
 
-        Rails.application.env_config["omniauth.auth"] = OmniAuth.config.mock_auth[:google_oauth2]
-
-        expect { subject }.to change(Account, :count).by(1)
-
-        subject
+      it "creates a session of the created account" do
+        sign_in
 
         expect(Account.first).to have_attributes(
           name: "John Smith",
@@ -38,29 +20,14 @@ RSpec.describe(SessionsController, type: :request) do
     end
 
     context "when authenticated account exist in application" do
-      it "just logs into the account" do
-        OmniAuth.config.test_mode = true
-        OmniAuth.config.mock_auth[:google_oauth2] = OmniAuth::AuthHash.new(
-          {
-            provider: "google_oauth2",
-            uid: '12345',
-            info: {
-              "name" => "John Smith",
-              "email" => "john.smith@gmail.com",
-              "unverified_email" => "john.smith@gmail.com",
-              "email_verified" => true,
-              "first_name" => "John",
-              "last_name" => "Smith"
-            }
-          }
-        )
+      it "does not create new account" do
+        account = FactoryBot.create(:account)
+        expect { sign_in(account:) }.to change(Account, :count).by(0)
+      end
 
-        FactoryBot.create(:account)
-        Rails.application.env_config["omniauth.auth"] = OmniAuth.config.mock_auth[:google_oauth2]
-
-        expect { subject }.to change(Account, :count).by(0)
-
-        subject
+      it "creates a session of the passed in account" do
+        account = FactoryBot.create(:account)
+        sign_in(account:)
 
         expect(Account.first).to have_attributes(
           name: "John Smith",
@@ -78,26 +45,7 @@ RSpec.describe(SessionsController, type: :request) do
     subject { delete "/logout" }
 
     it "clears the account session" do
-      OmniAuth.config.test_mode = true
-      OmniAuth.config.mock_auth[:google_oauth2] = OmniAuth::AuthHash.new(
-        {
-          provider: "google_oauth2",
-          uid: '12345',
-          info: {
-            "name" => "John Smith",
-            "email" => "john.smith@gmail.com",
-            "unverified_email" => "john.smith@gmail.com",
-            "email_verified" => true,
-            "first_name" => "John",
-            "last_name" => "Smith"
-          }
-        }
-      )
-
-      Rails.application.env_config["omniauth.auth"] = OmniAuth.config.mock_auth[:google_oauth2]
-
-      # simulate login
-      get "/auth/google_oauth2/callback"
+      sign_in
 
       expect(session[:account_id]).to eq(Account.first.id)
 
