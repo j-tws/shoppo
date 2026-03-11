@@ -13,7 +13,10 @@ class SearchController < ApplicationController
     search_response = client.search_products(search_params)
     products_json = JSON.parse(search_response.body)["Products"].to_a
 
-    products_json.map { ProductPresenter.from_woolworths_product_json(it) }
+    # search_response = File.read("spec/data/ww_hummus_response.json")
+    # products_json = JSON.parse(search_response)["Products"].to_a
+
+    @woolworths_products ||= products_json.map { ProductPresenter.from_woolworths_product_json(it) }
   end
 
   def coles_products
@@ -23,7 +26,11 @@ class SearchController < ApplicationController
 
     search_response = coles_client.search_products(search_params)
     coles_products_json = JSON.parse(search_response.body)["pageProps"]["searchResults"]["results"]
-    coles_products_json.filter_map { ProductPresenter.from_coles_product_json(it) if it["_type"] == "PRODUCT" }
+
+    # search_response = File.read("spec/data/coles_chips_response.json")
+    # coles_products_json = JSON.parse(search_response)["pageProps"]["searchResults"]["results"]
+
+    @coles_products ||= coles_products_json.filter_map { ProductPresenter.from_coles_product_json(it) if it["_type"] == "PRODUCT" }
   end
 
   def account_cart_items

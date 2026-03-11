@@ -7,7 +7,7 @@
 <div class="drawer">
   <input id="cart-item-drawer" type="checkbox" class="drawer-toggle" />
   <div class="drawer-content">
-    <section class="py-8 px-4 mx-auto flex gap-5 justify-center">
+    <section class="py-8 px-4 mx-auto flex flex-wrap gap-5 justify-center min-w-sm">
       <%= form_with url: "/search", method: :get, class: "flex gap-5" do |form| %>
         <%= form.label :products_search, class: "input" do %>
           <svg class="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
@@ -29,14 +29,14 @@
       <label for="cart-item-drawer" class="btn drawer-button">Open saved items</label>
     </section>
 
-    <section class="flex flex-row w-full max-w-6xl gap-4 mx-auto">
-      <div class="p-5 flex flex-col gap-4 basis-1/2">
+    <section class="flex flex-row gap-8 mx-auto flex-wrap justify-center">
+      <div class="p-5 flex flex-col gap-4 max-w-md min-w-xs">
         <%= render partial: "products_collection", locals: {
           origin: "Woolworths",
           products: woolworths_products
         } %>
       </div>
-      <div class="p-5 flex flex-col gap-4 basis-1/2">
+      <div class="p-5 flex flex-col gap-4 max-w-md min-w-xs">
         <%= render partial: "products_collection", locals: {
           origin: "Coles",
           products: coles_products
