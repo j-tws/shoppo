@@ -7,9 +7,9 @@
 <div class="drawer">
   <input id="cart-item-drawer" type="checkbox" class="drawer-toggle" />
   <div class="drawer-content">
-    <section class="py-8 px-4 mx-auto flex flex-wrap gap-5 justify-center min-w-sm">
-      <%= form_with url: "/search", method: :get, class: "flex gap-5" do |form| %>
-        <%= form.label :products_search, class: "input" do %>
+    <section class="py-8 px-4 mx-auto flex flex-wrap gap-5 justify-center min-w-[200px]">
+      <%= form_with url: "/search", method: :get, class: "flex flex-wrap gap-5 max-w-[1200px] justify-center w-full min-w-[400px]" do |form| %>
+        <%= form.label :products_search, class: "input w-3/4 max-w-[500px]" do %>
           <svg class="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
             <g
               stroke-linejoin="round"
@@ -24,9 +24,9 @@
           </svg>
           <%= form.search_field :products_search, placeholder: "Search products here..." %>
         <% end %>
-        <%= form.submit "Find sales", class: "btn btn-neutral" %>
+        <%= form.submit "Find sales", class: "btn btn-neutral grow max-w-[200px]" %>
       <% end %>
-      <label for="cart-item-drawer" class="btn drawer-button">Open saved items</label>
+      <label for="cart-item-drawer" class="btn drawer-button grow min-w-[100px] max-w-[200px]">Open saved items</label>
     </section>
 
     <section class="flex flex-row gap-8 mx-auto flex-wrap justify-center">
@@ -46,7 +46,7 @@
   </div>
   <div class="drawer-side">
     <label for="cart-item-drawer" aria-label="close sidebar" class="drawer-overlay"></label>
-    <ul class="list bg-base-100 rounded-box shadow-md min-h-full w-96 p-4">
+    <ul class="list bg-base-100 rounded-box shadow-md min-h-full w-2/3 max-w-96 p-4">
       <li class="p-4 pb-2 text-xs opacity-60 tracking-wide">Your saved items</li>
       <% account_cart_items.each do |cart_item| %>
         <%= turbo_frame_tag cart_item do %>
