@@ -1,24 +1,47 @@
-# README
+# Shoppo
+TLDR:
+Check sales at Woolworths and Coles in one place.
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Normally you'd have to open two websites to compare specials. Shoppo puts them on a single page so you only look once.
 
-Things you may want to cover:
+You can access the website here https://shoppo.au/
 
-* Ruby version
+## Built with
 
-* System dependencies
+A small Rails app. You log in with your Google account.
 
-* Configuration
+## What you need to run it yourself
 
-* Database creation
+You only need these if you want to run it on your own machine:
 
-* Database initialization
+1. A Google login (OAuth client ID and secret).
+2. A residential proxy IP — the supermarket sites can block you otherwise. (You may not need one just for local use.)
 
-* How to run the test suite
+## Quick start
 
-* Services (job queues, cache servers, search engines, etc.)
+You'll need Ruby 3.4.4 installed.
 
-* Deployment instructions
+1. Install everything:
+   ```sh
+   bin/setup
+   ```
 
-* ...
+2. Add your Google login keys to the app's secret settings:
+   ```sh
+   bin/rails credentials:edit
+   ```
+
+   Then fill in:
+   ```yml
+   google_client_id: your-client-id
+   google_secret: your-secret
+   ```
+
+3. Start the app:
+   ```sh
+   bin/dev
+   ```
+
+4. Open http://localhost:5000 in your browser.
+
+
