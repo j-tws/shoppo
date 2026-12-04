@@ -39,7 +39,7 @@ gem "thruster", require: false
 
 # Strategy to authenticate with Google via OAuth2 in OmniAuth.
 gem "omniauth-google-oauth2", "~> 1.2"
-gem "omniauth-rails_csrf_protection", "~> 1.0"
+gem "omniauth-rails_csrf_protection", "~> 2.0"
 
 # Tailwind for rails
 gem "tailwindcss-rails", "~> 4.3"
